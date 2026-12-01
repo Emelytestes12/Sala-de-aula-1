@@ -1,0 +1,51 @@
+# Exercício de Modelagem UML
+Tema: Modelagem de um Sistema de Biblioteca
+
+1. Qual é o principal problema que o sistema pretende resolver?
+O principal problema é a dificuldade que a biblioteca tem para organizar e controlar os livros, os empréstimos e as devoluções, pois atualmente tudo é feito manualmente. Isso pode causar erros, perda de informações e dificuldade para saber quais livros estão disponíveis ou atrasados. Com o sistema, será mais fácil organizar essas informações e controlar tudo de forma mais rápida.
+
+2. Quem serão os atores que interagem com o sistema?
+Os atores serão:
+
+Bibliotecário: será responsável por cadastrar os livros, controlar a quantidade de exemplares disponíveis, registrar os empréstimos e as devoluções.
+
+Usuário: será a pessoa que vai utilizar o sistema para consultar os livros disponíveis, pegar livros emprestados e realizar as devoluções.
+
+3. Identifique pelo menos cinco requisitos funcionais.
+Os requisitos funcionais são as funções que o sistema deverá realizar.
+
+Cadastrar livros: permitir que o bibliotecário cadastre novos livros, colocando informações como título, autor e editora.
+
+Consultar livros: permitir que os usuários pesquisem os livros disponíveis na biblioteca.
+
+Realizar empréstimos: permitir que o bibliotecário registre quando um usuário pegar um livro emprestado.
+
+Registrar devoluções: permitir que o bibliotecário registre quando um livro for devolvido.
+
+Controlar exemplares: mostrar a quantidade de livros disponíveis e emprestados.
+
+Consultar atrasos: permitir verificar quais livros ainda não foram devolvidos dentro do prazo.
+
+4. Identifique dois requisitos não funcionais.
+Os requisitos não funcionais são características de como o sistema deve funcionar.
+
+Facilidade de uso: o sistema deve ser simples e fácil de entender, para que o bibliotecário e os usuários consigam utilizá-lo sem dificuldades.
+
+Segurança: o sistema deve proteger as informações cadastradas, evitando que pessoas sem autorização tenham acesso aos dados.
+
+5. Quais regras de negócio devem ser consideradas para o empréstimo de livros?
+As regras que devem ser consideradas são:
+
+O usuário só poderá pegar emprestado um livro que esteja disponível na biblioteca.
+
+Todo empréstimo deverá ter uma data de retirada e uma data prevista para devolução.
+
+O bibliotecário deverá registrar todos os empréstimos realizados.
+
+O usuário deverá devolver o livro dentro do prazo estabelecido.
+
+Caso o livro não seja devolvido na data prevista, o sistema deverá identificar que o empréstimo está atrasado.
+
+Quando o livro for devolvido, o bibliotecário deverá registrar a devolução no sistema.
+
+Depois da devolução, o livro deverá voltar a aparecer como disponível para outros usuários.
