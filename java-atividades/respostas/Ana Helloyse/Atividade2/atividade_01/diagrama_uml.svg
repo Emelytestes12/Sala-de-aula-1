@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1154" height="618" viewBox="0 0 1154 618">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="577.0" y="32" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="bold" fill="#111827">Atividade 1 — Sistema de Funcionários</text>
+<rect x="381.3" y="60.0" width="391.4" height="242.0" fill="#ffffff" stroke="#1f2937" stroke-width="1.5"/>
+<rect x="381.3" y="60.0" width="391.4" height="38.0" fill="#dbeafe" stroke="#1f2937" stroke-width="1.5"/>
+<text x="577.0" y="85.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#111827">Funcionario</text>
+<line x1="381.3" y1="150.0" x2="772.7" y2="150.0" stroke="#1f2937" stroke-width="1.5"/>
+<text x="393.3" y="117.0" font-family="Consolas, Menlo, monospace" font-size="13" fill="#111827" xml:space="preserve">- nome : String</text>
+<text x="393.3" y="137.0" font-family="Consolas, Menlo, monospace" font-size="13" fill="#111827" xml:space="preserve">- salario : double</text>
+<text x="393.3" y="169.0" font-family="Consolas, Menlo, monospace" font-size="13" fill="#111827" xml:space="preserve">+ Funcionario(nome : String, salario : double)</text>
+<text x="393.3" y="189.0" font-family="Consolas, Menlo, monospace" font-size="13" fill="#111827" xml:space="preserve">+ getNome() : String</text>
+<text x="393.3" y="209.0" font-family="Consolas, Menlo, monospace" font-size="13" fill="#111827" xml:space="preserve">+ setNome(nome : String) : void</text>
+<text x="393.3" y="229.0" font-family="Consolas, Menlo, monospace" font-size="13" fill="#111827" xml:space="preserve">+ getSalario() : double</text>
+<text x="393.3" y="249.0" font-family="Consolas, Menlo, monospace" font-size="13" fill="#111827" xml:space="preserve">+ setSalario(salario : double) : void</text>
+<text x="393.3" y="269.0" font-family="Consolas, Menlo, monospace" font-size="13" fill="#111827" xml:space="preserve">+ calcularSalario() : double</text>
+<text x="393.3" y="289.0" font-family="Consolas, Menlo, monospace" font-size="13" fill="#111827" xml:space="preserve">+ exibirDados() : void</text>
+<rect x="40.0" y="396.0" width="486.2" height="182.0" fill="#ffffff" stroke="#1f2937" stroke-width="1.5"/>
+<rect x="40.0" y="396.0" width="486.2" height="38.0" fill="#dbeafe" stroke="#1f2937" stroke-width="1.5"/>
+<text x="283.1" y="421.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#111827">Gerente</text>
+<line x1="40.0" y1="466.0" x2="526.2" y2="466.0" stroke="#1f2937" stroke-width="1.5"/>
+<text x="52.0" y="453.0" font-family="Consolas, Menlo, monospace" font-size="13" fill="#111827" xml:space="preserve">- bonus : double</text>
+<text x="52.0" y="485.0" font-family="Consolas, Menlo, monospace" font-size="13" fill="#111827" xml:space="preserve">+ Gerente(nome : String, salario : double, bonus : double)</text>
+<text x="52.0" y="505.0" font-family="Consolas, Menlo, monospace" font-size="13" fill="#111827" xml:space="preserve">+ getBonus() : double</text>
+<text x="52.0" y="525.0" font-family="Consolas, Menlo, monospace" font-size="13" fill="#111827" xml:space="preserve">+ setBonus(bonus : double) : void</text>
+<text x="52.0" y="545.0" font-family="Consolas, Menlo, monospace" font-size="13" fill="#111827" xml:space="preserve">+ calcularSalario() : double</text>
+<text x="52.0" y="565.0" font-family="Consolas, Menlo, monospace" font-size="13" fill="#111827" xml:space="preserve">+ exibirDados() : void</text>
+<rect x="596.2" y="396.0" width="517.8" height="182.0" fill="#ffffff" stroke="#1f2937" stroke-width="1.5"/>
+<rect x="596.2" y="396.0" width="517.8" height="38.0" fill="#dbeafe" stroke="#1f2937" stroke-width="1.5"/>
+<text x="855.1" y="421.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#111827">Vendedor</text>
+<line x1="596.2" y1="466.0" x2="1114.0" y2="466.0" stroke="#1f2937" stroke-width="1.5"/>
+<text x="608.2" y="453.0" font-family="Consolas, Menlo, monospace" font-size="13" fill="#111827" xml:space="preserve">- comissao : double</text>
+<text x="608.2" y="485.0" font-family="Consolas, Menlo, monospace" font-size="13" fill="#111827" xml:space="preserve">+ Vendedor(nome : String, salario : double, comissao : double)</text>
+<text x="608.2" y="505.0" font-family="Consolas, Menlo, monospace" font-size="13" fill="#111827" xml:space="preserve">+ getComissao() : double</text>
+<text x="608.2" y="525.0" font-family="Consolas, Menlo, monospace" font-size="13" fill="#111827" xml:space="preserve">+ setComissao(comissao : double) : void</text>
+<text x="608.2" y="545.0" font-family="Consolas, Menlo, monospace" font-size="13" fill="#111827" xml:space="preserve">+ calcularSalario() : double</text>
+<text x="608.2" y="565.0" font-family="Consolas, Menlo, monospace" font-size="13" fill="#111827" xml:space="preserve">+ exibirDados() : void</text>
+<polygon points="577.0,302.0 567.0,320.0 587.0,320.0" fill="#ffffff" stroke="#1f2937" stroke-width="1.5"/>
+<line x1="577.0" y1="320.0" x2="577.0" y2="358.0" stroke="#1f2937" stroke-width="1.5"/>
+<line x1="283.1" y1="358.0" x2="855.1" y2="358.0" stroke="#1f2937" stroke-width="1.5"/>
+<line x1="283.1" y1="358.0" x2="283.1" y2="396.0" stroke="#1f2937" stroke-width="1.5"/>
+<line x1="855.1" y1="358.0" x2="855.1" y2="396.0" stroke="#1f2937" stroke-width="1.5"/>
+</svg>

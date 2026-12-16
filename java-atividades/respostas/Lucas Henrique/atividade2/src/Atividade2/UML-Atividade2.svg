@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="912" height="540" viewBox="0 0 912 540" font-family="Consolas, monospace" font-size="12">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="10" y="20" font-size="13" fill="#555">UML - Atividade 2</text>
+<polyline points="232.0,342 232.0,297 456.0,297 456.0,268" fill="none" stroke="#333" stroke-width="1.2"/>
+<polyline points="698.0,342 698.0,297 456.0,297 456.0,268" fill="none" stroke="#333" stroke-width="1.2"/>
+<polygon points="456.0,252 447.0,268 465.0,268" fill="#fff" stroke="#333" stroke-width="1.2"/>
+<rect x="322.0" y="40" width="268" height="212" fill="#fff" stroke="#6c8ebf"/>
+<rect x="322.0" y="40" width="268" height="26" fill="#dae8fc" stroke="#6c8ebf"/>
+<text x="456.0" y="57" text-anchor="middle" font-weight="bold">Animal</text>
+<text x="330.0" y="83">- nome: String</text>
+<text x="330.0" y="101">- idade: int</text>
+<line x1="322.0" y1="114.0" x2="590.0" y2="114.0" stroke="#6c8ebf"/>
+<text x="330.0" y="133.0">+ Animal(nome: String, idade: int)</text>
+<text x="330.0" y="151.0">+ getNome(): String</text>
+<text x="330.0" y="169.0">+ setNome(nome: String): void</text>
+<text x="330.0" y="187.0">+ getIdade(): int</text>
+<text x="330.0" y="205.0">+ setIdade(idade: int): void</text>
+<text x="330.0" y="223.0">+ emitirSom(): void</text>
+<text x="330.0" y="241.0">+ exibirDados(): void</text>
+<rect x="40.0" y="342" width="384" height="158" fill="#fff" stroke="#6c8ebf"/>
+<rect x="40.0" y="342" width="384" height="26" fill="#dae8fc" stroke="#6c8ebf"/>
+<text x="232.0" y="359" text-anchor="middle" font-weight="bold">Cachorro</text>
+<text x="48.0" y="385">- raca: String</text>
+<line x1="40.0" y1="398.0" x2="424.0" y2="398.0" stroke="#6c8ebf"/>
+<text x="48.0" y="417.0">+ Cachorro(nome: String, idade: int, raca: String)</text>
+<text x="48.0" y="435.0">+ getRaca(): String</text>
+<text x="48.0" y="453.0">+ setRaca(raca: String): void</text>
+<text x="48.0" y="471.0">+ emitirSom(): void</text>
+<text x="48.0" y="489.0">+ exibirDados(): void</text>
+<rect x="524.0" y="342" width="348" height="158" fill="#fff" stroke="#6c8ebf"/>
+<rect x="524.0" y="342" width="348" height="26" fill="#dae8fc" stroke="#6c8ebf"/>
+<text x="698.0" y="359" text-anchor="middle" font-weight="bold">Gato</text>
+<text x="532.0" y="385">- cor: String</text>
+<line x1="524.0" y1="398.0" x2="872.0" y2="398.0" stroke="#6c8ebf"/>
+<text x="532.0" y="417.0">+ Gato(nome: String, idade: int, cor: String)</text>
+<text x="532.0" y="435.0">+ getCor(): String</text>
+<text x="532.0" y="453.0">+ setCor(cor: String): void</text>
+<text x="532.0" y="471.0">+ emitirSom(): void</text>
+<text x="532.0" y="489.0">+ exibirDados(): void</text>
+</svg>

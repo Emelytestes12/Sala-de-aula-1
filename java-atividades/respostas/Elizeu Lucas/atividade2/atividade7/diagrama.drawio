@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net">
+  <diagram name="Atividade 7" id="atividade7">
+    <mxGraphModel dx="1400" dy="1200" grid="1" gridSize="10" page="1" pageWidth="1400" pageHeight="1400" background="#ffffff">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="MaterialBiblioteca" value="MaterialBiblioteca" style="swimlane;html=1;startSize=44;horizontal=1;fillColor=#ffffff;swimlaneFillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontSize=15;fontStyle=1;align=center;collapsible=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="450" y="40" width="650" height="239" />
+        </mxCell>
+        <mxCell id="MaterialBiblioteca-atributos" value="- titulo: String&lt;br&gt;- anoPublicacao: int" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=top;spacing=8;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontSize=13;" vertex="1" parent="MaterialBiblioteca">
+          <mxGeometry as="geometry" y="44" width="650" height="60" />
+        </mxCell>
+        <mxCell id="MaterialBiblioteca-operacoes" value="+ MaterialBiblioteca(titulo: String, anoPublicacao: int)&lt;br&gt;+ getTitulo(): String&lt;br&gt;+ getAnoPublicacao(): int&lt;br&gt;+ calcularPrazoEmprestimo(): int&lt;br&gt;+ exibirInformacoes(): void" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=top;spacing=8;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontSize=13;" vertex="1" parent="MaterialBiblioteca">
+          <mxGeometry as="geometry" y="104" width="650" height="135" />
+        </mxCell>
+        <mxCell id="Livro" value="Livro" style="swimlane;html=1;startSize=44;horizontal=1;fillColor=#ffffff;swimlaneFillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontSize=15;fontStyle=1;align=center;collapsible=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="30" y="650" width="650" height="196" />
+        </mxCell>
+        <mxCell id="Livro-atributos" value="- autor: String" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=top;spacing=8;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontSize=13;" vertex="1" parent="Livro">
+          <mxGeometry as="geometry" y="44" width="650" height="40" />
+        </mxCell>
+        <mxCell id="Livro-operacoes" value="+ Livro(titulo: String, anoPublicacao: int, autor: String)&lt;br&gt;+ getAutor(): String&lt;br&gt;+ calcularPrazoEmprestimo(): int&lt;br&gt;+ exibirInformacoes(): void" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=top;spacing=8;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontSize=13;" vertex="1" parent="Livro">
+          <mxGeometry as="geometry" y="84" width="650" height="112" />
+        </mxCell>
+        <mxCell id="Livro-heranca" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=0;endSize=20;strokeColor=#000000;strokeWidth=1.5;exitX=0.5;exitY=0;entryX=0.25;entryY=1;" edge="1" parent="1" source="Livro" target="MaterialBiblioteca">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="Revista" value="Revista" style="swimlane;html=1;startSize=44;horizontal=1;fillColor=#ffffff;swimlaneFillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontSize=15;fontStyle=1;align=center;collapsible=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="720" y="650" width="650" height="196" />
+        </mxCell>
+        <mxCell id="Revista-atributos" value="- edicao: int" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=top;spacing=8;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontSize=13;" vertex="1" parent="Revista">
+          <mxGeometry as="geometry" y="44" width="650" height="40" />
+        </mxCell>
+        <mxCell id="Revista-operacoes" value="+ Revista(titulo: String, anoPublicacao: int, edicao: int)&lt;br&gt;+ getEdicao(): int&lt;br&gt;+ calcularPrazoEmprestimo(): int&lt;br&gt;+ exibirInformacoes(): void" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=top;spacing=8;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontSize=13;" vertex="1" parent="Revista">
+          <mxGeometry as="geometry" y="84" width="650" height="112" />
+        </mxCell>
+        <mxCell id="Revista-heranca" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=0;endSize=20;strokeColor=#000000;strokeWidth=1.5;exitX=0.5;exitY=0;entryX=0.75;entryY=1;" edge="1" parent="1" source="Revista" target="MaterialBiblioteca">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

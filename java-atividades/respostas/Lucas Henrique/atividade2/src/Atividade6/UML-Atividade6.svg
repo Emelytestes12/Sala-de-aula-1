@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="731" height="484" viewBox="0 0 731 484" font-family="Consolas, monospace" font-size="12">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="10" y="20" font-size="13" fill="#555">UML - Atividade 6</text>
+<polyline points="156.0,232 156.0,187 365.5,187 365.5,158" fill="none" stroke="#333" stroke-width="1.2"/>
+<polyline points="531.5,232 531.5,187 365.5,187 365.5,158" fill="none" stroke="#333" stroke-width="1.2"/>
+<polygon points="365.5,142 356.5,158 374.5,158" fill="#fff" stroke="#333" stroke-width="1.2"/>
+<rect x="255.5" y="40" width="220" height="102" fill="#fff" stroke="#6c8ebf"/>
+<rect x="255.5" y="40" width="220" height="42" fill="#dae8fc" stroke="#6c8ebf"/>
+<text x="365.5" y="57" text-anchor="middle">&#171;abstract&#187;</text>
+<text x="365.5" y="73" text-anchor="middle" font-weight="bold" font-style="italic">FormaGeometrica</text>
+<line x1="255.5" y1="94.0" x2="475.5" y2="94.0" stroke="#6c8ebf"/>
+<text x="263.5" y="113.0" font-style="italic">+ calcularArea(): double</text>
+<text x="263.5" y="131.0">+ exibirResultado(): void</text>
+<rect x="40.0" y="232" width="232" height="158" fill="#fff" stroke="#6c8ebf"/>
+<rect x="40.0" y="232" width="232" height="26" fill="#dae8fc" stroke="#6c8ebf"/>
+<text x="156.0" y="249" text-anchor="middle" font-weight="bold">Circulo</text>
+<text x="48.0" y="275">- raio: double</text>
+<line x1="40.0" y1="288.0" x2="272.0" y2="288.0" stroke="#6c8ebf"/>
+<text x="48.0" y="307.0">+ Circulo(raio: double)</text>
+<text x="48.0" y="325.0">+ getRaio(): double</text>
+<text x="48.0" y="343.0">+ setRaio(raio: double): void</text>
+<text x="48.0" y="361.0">+ calcularArea(): double</text>
+<text x="48.0" y="379.0">+ exibirResultado(): void</text>
+<rect x="372.0" y="232" width="319" height="212" fill="#fff" stroke="#6c8ebf"/>
+<rect x="372.0" y="232" width="319" height="26" fill="#dae8fc" stroke="#6c8ebf"/>
+<text x="531.5" y="249" text-anchor="middle" font-weight="bold">Retangulo</text>
+<text x="380.0" y="275">- base: double</text>
+<text x="380.0" y="293">- altura: double</text>
+<line x1="372.0" y1="306.0" x2="691.0" y2="306.0" stroke="#6c8ebf"/>
+<text x="380.0" y="325.0">+ Retangulo(base: double, altura: double)</text>
+<text x="380.0" y="343.0">+ getBase(): double</text>
+<text x="380.0" y="361.0">+ setBase(base: double): void</text>
+<text x="380.0" y="379.0">+ getAltura(): double</text>
+<text x="380.0" y="397.0">+ setAltura(altura: double): void</text>
+<text x="380.0" y="415.0">+ calcularArea(): double</text>
+<text x="380.0" y="433.0">+ exibirResultado(): void</text>
+</svg>

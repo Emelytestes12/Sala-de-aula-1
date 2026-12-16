@@ -1,0 +1,53 @@
+RESOLUÇÃO — ATIVIDADE 2: HERANÇA, POLIMORFISMO E UML
+
+ORGANIZAÇÃO
+- Atividades 01 a 10: cada pasta contém as três classes pedidas e Main.java.
+- Cada pasta também contém um arquivo .puml com o diagrama UML em PlantUML.
+- Para executar uma atividade: entre na pasta correspondente e execute:
+    javac *.java
+    java Main
+
+DIAGRAMAS UML
+Os arquivos .puml podem ser abertos/importados em ferramentas compatíveis com PlantUML.
+A seta de triângulo vazio aponta para a superclasse (ex.: Funcionario <|-- Gerente).
+Visibilidade UML: + público, - privado, # protegido.
+
+QUESTÕES TEÓRICAS — GABARITO COMENTADO
+
+11) Alternativa B.
+Classe é um modelo que define atributos (dados) e métodos (comportamentos) dos objetos.
+A alternativa A descreve um objeto, que é uma instância da classe.
+
+12) Alternativa C — Encapsulamento.
+O atributo saldo fica protegido dentro da classe e só pode ser alterado por métodos controlados, como depositar() e sacar().
+
+13) Alternativa E — Herança.
+Professor e Aluno podem herdar atributos comuns de Pessoa. A superclasse reúne características compartilhadas.
+
+14) Alternativa A — Polimorfismo.
+O mesmo método emitirSom() pode apresentar comportamentos diferentes em Cachorro e Gato, por meio de sobrescrita.
+
+15) Alternativa D.
+UML é uma linguagem visual padronizada para especificar, visualizar e documentar sistemas.
+
+16) Alternativa B.
++ significa público, - significa privado e # significa protegido.
+
+17) Alternativa C.
+Os sinais - indicam atributos privados; os sinais + indicam métodos públicos. getNome() retorna String e estudar() retorna void.
+
+18) Alternativa A.
+A multiplicidade indica um usuário para zero ou muitos empréstimos (1 para 0..*). Cada empréstimo pertence a exatamente um usuário.
+
+19) Alternativa E.
+Casos de uso representam atores e funcionalidades; classes representam estrutura e relacionamentos; sequência representa interações ao longo do tempo.
+
+20) Alternativa B.
+Cachorro herda de Animal com extends e sobrescreve emitirSom() com @Override. Ao chamar o método no objeto Cachorro, é exibido "Au au!".
+
+OBSERVAÇÕES DE IMPLEMENTAÇÃO
+- Os atributos estão privados. Foram incluídos getters para leitura e setters apenas quando úteis; não foi necessário criar setters indiscriminadamente.
+- Os construtores das subclasses usam super(...) para inicializar os atributos herdados.
+- Nas atividades em que o enunciado pede sobrescrita, foi utilizada a anotação @Override.
+- Na atividade 6, FormaGeometrica é abstrata, portanto não pode ser instanciada diretamente.
+- A atividade 5 interpreta taxaSaque como uma taxa fixa em dinheiro, pois o enunciado diz "taxa fixa". A ContaPoupanca não desconta taxa no saque.

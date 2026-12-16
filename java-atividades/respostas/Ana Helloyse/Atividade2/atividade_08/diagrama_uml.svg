@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1027" height="558" viewBox="0 0 1027 558">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="513.8" y="32" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="bold" fill="#111827">Atividade 8 — Sistema de Pagamentos</text>
+<rect x="369.4" y="60.0" width="288.7" height="182.0" fill="#ffffff" stroke="#1f2937" stroke-width="1.5"/>
+<rect x="369.4" y="60.0" width="288.7" height="38.0" fill="#dbeafe" stroke="#1f2937" stroke-width="1.5"/>
+<text x="513.8" y="85.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#111827">Pagamento</text>
+<line x1="369.4" y1="130.0" x2="658.1" y2="130.0" stroke="#1f2937" stroke-width="1.5"/>
+<text x="381.4" y="117.0" font-family="Consolas, Menlo, monospace" font-size="13" fill="#111827" xml:space="preserve">- valor : double</text>
+<text x="381.4" y="149.0" font-family="Consolas, Menlo, monospace" font-size="13" fill="#111827" xml:space="preserve">+ Pagamento(valor : double)</text>
+<text x="381.4" y="169.0" font-family="Consolas, Menlo, monospace" font-size="13" fill="#111827" xml:space="preserve">+ getValor() : double</text>
+<text x="381.4" y="189.0" font-family="Consolas, Menlo, monospace" font-size="13" fill="#111827" xml:space="preserve">+ setValor(valor : double) : void</text>
+<text x="381.4" y="209.0" font-family="Consolas, Menlo, monospace" font-size="13" fill="#111827" xml:space="preserve">+ processarPagamento() : void</text>
+<text x="381.4" y="229.0" font-family="Consolas, Menlo, monospace" font-size="13" fill="#111827" xml:space="preserve">+ exibirComprovante() : void</text>
+<rect x="40.0" y="336.0" width="415.1" height="182.0" fill="#ffffff" stroke="#1f2937" stroke-width="1.5"/>
+<rect x="40.0" y="336.0" width="415.1" height="38.0" fill="#dbeafe" stroke="#1f2937" stroke-width="1.5"/>
+<text x="247.5" y="361.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#111827">PagamentoPix</text>
+<line x1="40.0" y1="406.0" x2="455.1" y2="406.0" stroke="#1f2937" stroke-width="1.5"/>
+<text x="52.0" y="393.0" font-family="Consolas, Menlo, monospace" font-size="13" fill="#111827" xml:space="preserve">- chavePix : String</text>
+<text x="52.0" y="425.0" font-family="Consolas, Menlo, monospace" font-size="13" fill="#111827" xml:space="preserve">+ PagamentoPix(valor : double, chavePix : String)</text>
+<text x="52.0" y="445.0" font-family="Consolas, Menlo, monospace" font-size="13" fill="#111827" xml:space="preserve">+ getChavePix() : String</text>
+<text x="52.0" y="465.0" font-family="Consolas, Menlo, monospace" font-size="13" fill="#111827" xml:space="preserve">+ setChavePix(chavePix : String) : void</text>
+<text x="52.0" y="485.0" font-family="Consolas, Menlo, monospace" font-size="13" fill="#111827" xml:space="preserve">+ processarPagamento() : void</text>
+<text x="52.0" y="505.0" font-family="Consolas, Menlo, monospace" font-size="13" fill="#111827" xml:space="preserve">+ exibirComprovante() : void</text>
+<rect x="525.1" y="336.0" width="462.5" height="182.0" fill="#ffffff" stroke="#1f2937" stroke-width="1.5"/>
+<rect x="525.1" y="336.0" width="462.5" height="38.0" fill="#dbeafe" stroke="#1f2937" stroke-width="1.5"/>
+<text x="756.3" y="361.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#111827">PagamentoCartao</text>
+<line x1="525.1" y1="406.0" x2="987.6" y2="406.0" stroke="#1f2937" stroke-width="1.5"/>
+<text x="537.1" y="393.0" font-family="Consolas, Menlo, monospace" font-size="13" fill="#111827" xml:space="preserve">- numeroParcelas : int</text>
+<text x="537.1" y="425.0" font-family="Consolas, Menlo, monospace" font-size="13" fill="#111827" xml:space="preserve">+ PagamentoCartao(valor : double, numeroParcelas : int)</text>
+<text x="537.1" y="445.0" font-family="Consolas, Menlo, monospace" font-size="13" fill="#111827" xml:space="preserve">+ getNumeroParcelas() : int</text>
+<text x="537.1" y="465.0" font-family="Consolas, Menlo, monospace" font-size="13" fill="#111827" xml:space="preserve">+ setNumeroParcelas(numeroParcelas : int) : void</text>
+<text x="537.1" y="485.0" font-family="Consolas, Menlo, monospace" font-size="13" fill="#111827" xml:space="preserve">+ processarPagamento() : void</text>
+<text x="537.1" y="505.0" font-family="Consolas, Menlo, monospace" font-size="13" fill="#111827" xml:space="preserve">+ exibirComprovante() : void</text>
+<polygon points="513.8,242.0 503.8,260.0 523.8,260.0" fill="#ffffff" stroke="#1f2937" stroke-width="1.5"/>
+<line x1="513.8" y1="260.0" x2="513.8" y2="298.0" stroke="#1f2937" stroke-width="1.5"/>
+<line x1="247.5" y1="298.0" x2="756.3" y2="298.0" stroke="#1f2937" stroke-width="1.5"/>
+<line x1="247.5" y1="298.0" x2="247.5" y2="336.0" stroke="#1f2937" stroke-width="1.5"/>
+<line x1="756.3" y1="298.0" x2="756.3" y2="336.0" stroke="#1f2937" stroke-width="1.5"/>
+</svg>

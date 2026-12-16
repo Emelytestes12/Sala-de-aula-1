@@ -1,0 +1,12 @@
+GABARITO - ATIVIDADES DE JAVA (POO & UML) - QUESTÕES 11 A 20
+
+Atividade 11: b) Um modelo que define atributos e comportamentos de objetos.
+Atividade 12: c) Encapsulamento.
+Atividade 13: e) Herança.
+Atividade 14: a) Polimorfismo.
+Atividade 15: d) É uma linguagem visual padronizada utilizada para especificar, visualizar e documentar sistemas.
+Atividade 16: b) Público, privado e protegido.
+Atividade 17: c) Os atributos são privados e os métodos apresentados são públicos.
+Atividade 18: a) 1 para 0..*.
+Atividade 19: e) Diagrama de casos de uso: representa funcionalidades e atores; diagrama de classes: representa classes e relacionamentos; diagrama de sequência: representa interações ao longo do tempo.
+Atividade 20: b) A classe Cachorro herda da classe Animal e sobrescreve o método emitirSom(), fazendo com que a mensagem "Au au!" seja exibida.

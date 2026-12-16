@@ -1,0 +1,10 @@
+Samsung - Desligado
+Televisão ligada no canal 5
+Samsung - Ligado
+Samsung - Desligado
+
+Dell - Desligado
+Computador iniciando o sistema operacional Windows
+Dell - Ligado
+Dell - Desligado
+

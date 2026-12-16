@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net">
+  <diagram name="Atividade 1" id="atividade1">
+    <mxGraphModel dx="1400" dy="1200" grid="1" gridSize="10" page="1" pageWidth="1400" pageHeight="1400" background="#ffffff">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="Funcionario" value="Funcionario" style="swimlane;html=1;startSize=44;horizontal=1;fillColor=#ffffff;swimlaneFillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontSize=15;fontStyle=1;align=center;collapsible=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="450" y="40" width="650" height="239" />
+        </mxCell>
+        <mxCell id="Funcionario-atributos" value="- nome: String&lt;br&gt;- salario: double" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=top;spacing=8;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontSize=13;" vertex="1" parent="Funcionario">
+          <mxGeometry as="geometry" y="44" width="650" height="60" />
+        </mxCell>
+        <mxCell id="Funcionario-operacoes" value="+ Funcionario(nome: String, salario: double)&lt;br&gt;+ getNome(): String&lt;br&gt;+ getSalario(): double&lt;br&gt;+ calcularSalario(): double&lt;br&gt;+ exibirDados(): void" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=top;spacing=8;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontSize=13;" vertex="1" parent="Funcionario">
+          <mxGeometry as="geometry" y="104" width="650" height="135" />
+        </mxCell>
+        <mxCell id="Gerente" value="Gerente" style="swimlane;html=1;startSize=44;horizontal=1;fillColor=#ffffff;swimlaneFillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontSize=15;fontStyle=1;align=center;collapsible=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="30" y="650" width="650" height="196" />
+        </mxCell>
+        <mxCell id="Gerente-atributos" value="- bonus: double" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=top;spacing=8;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontSize=13;" vertex="1" parent="Gerente">
+          <mxGeometry as="geometry" y="44" width="650" height="40" />
+        </mxCell>
+        <mxCell id="Gerente-operacoes" value="+ Gerente(nome: String, salario: double, bonus: double)&lt;br&gt;+ getBonus(): double&lt;br&gt;+ calcularSalario(): double&lt;br&gt;+ exibirDados(): void" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=top;spacing=8;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontSize=13;" vertex="1" parent="Gerente">
+          <mxGeometry as="geometry" y="84" width="650" height="112" />
+        </mxCell>
+        <mxCell id="Gerente-heranca" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=0;endSize=20;strokeColor=#000000;strokeWidth=1.5;exitX=0.5;exitY=0;entryX=0.25;entryY=1;" edge="1" parent="1" source="Gerente" target="Funcionario">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="Vendedor" value="Vendedor" style="swimlane;html=1;startSize=44;horizontal=1;fillColor=#ffffff;swimlaneFillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontSize=15;fontStyle=1;align=center;collapsible=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="720" y="650" width="650" height="196" />
+        </mxCell>
+        <mxCell id="Vendedor-atributos" value="- comissao: double" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=top;spacing=8;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontSize=13;" vertex="1" parent="Vendedor">
+          <mxGeometry as="geometry" y="44" width="650" height="40" />
+        </mxCell>
+        <mxCell id="Vendedor-operacoes" value="+ Vendedor(nome: String, salario: double, comissao: double)&lt;br&gt;+ getComissao(): double&lt;br&gt;+ calcularSalario(): double&lt;br&gt;+ exibirDados(): void" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=top;spacing=8;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontSize=13;" vertex="1" parent="Vendedor">
+          <mxGeometry as="geometry" y="84" width="650" height="112" />
+        </mxCell>
+        <mxCell id="Vendedor-heranca" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=0;endSize=20;strokeColor=#000000;strokeWidth=1.5;exitX=0.5;exitY=0;entryX=0.75;entryY=1;" edge="1" parent="1" source="Vendedor" target="Funcionario">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

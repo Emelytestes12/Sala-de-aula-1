@@ -1,0 +1,18 @@
+classDiagram
+class Veiculo{
+-String marca
+-String modelo
+-int ano
++ligar() void
++exibirInformacoes() void
+}
+class Carro{
+-int numeroPortas
++ligar() void
+}
+class Moto{
+-int cilindradas
++ligar() void
+}
+Veiculo <|-- Carro
+Veiculo <|-- Moto

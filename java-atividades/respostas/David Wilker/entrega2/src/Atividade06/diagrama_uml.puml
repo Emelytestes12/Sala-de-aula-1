@@ -1,0 +1,29 @@
+@startuml diagrama_uml
+skinparam classAttributeIconSize 0
+abstract class FormaGeometrica {
+  + {abstract} calcularArea(): double
+  + exibirResultado(): void
+}
+
+class Circulo {
+  - raio: double
+  + Circulo(raio: double)
+  + calcularArea(): double
+  + getRaio(): double
+  + setRaio(raio: double): void
+}
+
+class Retangulo {
+  - base: double
+  - altura: double
+  + Retangulo(base: double, altura: double)
+  + calcularArea(): double
+  + getBase(): double
+  + setBase(base: double): void
+  + getAltura(): double
+  + setAltura(altura: double): void
+}
+
+FormaGeometrica <|-- Circulo
+FormaGeometrica <|-- Retangulo
+@enduml

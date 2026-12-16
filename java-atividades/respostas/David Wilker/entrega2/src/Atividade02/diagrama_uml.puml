@@ -1,0 +1,35 @@
+@startuml atividade2
+skinparam classAttributeIconSize 0
+class Animal {
+  - nome: String
+  - idade: int
+  + Animal(nome: String, idade: int)
+  + emitirSom(): void
+  + exibirDados(): void
+  + getNome(): String
+  + setNome(nome: String): void
+  + getIdade(): int
+  + setIdade(idade: int): void
+}
+
+class Cachorro {
+  - raca: String
+  + Cachorro(nome: String, idade: int, raca: String)
+  + emitirSom(): void
+  + exibirDados(): void
+  + getRaca(): String
+  + setRaca(raca: String): void
+}
+
+class Gato {
+  - cor: String
+  + Gato(nome: String, idade: int, cor: String)
+  + emitirSom(): void
+  + exibirDados(): void
+  + getCor(): String
+  + setCor(cor: String): void
+}
+
+Animal <|-- Cachorro
+Animal <|-- Gato
+@enduml

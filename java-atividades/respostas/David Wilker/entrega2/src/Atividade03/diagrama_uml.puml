@@ -1,0 +1,37 @@
+@startuml atividade03
+class Veiculo {
+  - marca: String
+  - modelo: String
+  - ano: int
+  + Veiculo(marca: String, modelo: String, ano: int)
+  + ligar(): void
+  + exibirInformacoes(): void
+  + getMarca(): String
+  + setMarca(marca: String): void
+  + getModelo(): String
+  + setModelo(modelo: String): void
+  + getAno(): int
+  + setAno(ano: int): void
+}
+
+class Carro {
+  - numeroPortas: int
+  + Carro(marca: String, modelo: String, ano: int, numeroPortas: int)
+  + ligar(): void
+  + exibirInformacoes(): void
+  + getNumeroPortas(): int
+  + setNumeroPortas(numeroPortas: int): void
+}
+
+class Moto {
+  - cilindradas: int
+  + Moto(marca: String, modelo: String, ano: int, cilindradas: int)
+  + ligar(): void
+  + exibirInformacoes(): void
+  + getCilindradas(): int
+  + setCilindradas(cilindradas: int): void
+}
+
+Veiculo <|-- Carro
+Veiculo <|-- Moto
+@enduml

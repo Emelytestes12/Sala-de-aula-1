@@ -1,0 +1,10 @@
+Nome: Ana
+Salário base: R$ 5000.00
+Salário total: R$ 6000.00
+Bônus: 1000.0
+
+Nome: Pedro
+Salário base: R$ 2500.00
+Salário total: R$ 3000.00
+Comissão: 500.0
+

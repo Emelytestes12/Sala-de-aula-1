@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1335" height="618" viewBox="0 0 1335 618">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="667.9" y="32" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="bold" fill="#111827">Atividade 10 — Sistema de Transporte</text>
+<rect x="409.0" y="60.0" width="517.8" height="242.0" fill="#ffffff" stroke="#1f2937" stroke-width="1.5"/>
+<rect x="409.0" y="60.0" width="517.8" height="38.0" fill="#dbeafe" stroke="#1f2937" stroke-width="1.5"/>
+<text x="667.9" y="85.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#111827">Transporte</text>
+<line x1="409.0" y1="150.0" x2="926.8" y2="150.0" stroke="#1f2937" stroke-width="1.5"/>
+<text x="421.0" y="117.0" font-family="Consolas, Menlo, monospace" font-size="13" fill="#111827" xml:space="preserve">- modelo : String</text>
+<text x="421.0" y="137.0" font-family="Consolas, Menlo, monospace" font-size="13" fill="#111827" xml:space="preserve">- capacidadePassageiros : int</text>
+<text x="421.0" y="169.0" font-family="Consolas, Menlo, monospace" font-size="13" fill="#111827" xml:space="preserve">+ Transporte(modelo : String, capacidadePassageiros : int)</text>
+<text x="421.0" y="189.0" font-family="Consolas, Menlo, monospace" font-size="13" fill="#111827" xml:space="preserve">+ getModelo() : String</text>
+<text x="421.0" y="209.0" font-family="Consolas, Menlo, monospace" font-size="13" fill="#111827" xml:space="preserve">+ setModelo(modelo : String) : void</text>
+<text x="421.0" y="229.0" font-family="Consolas, Menlo, monospace" font-size="13" fill="#111827" xml:space="preserve">+ getCapacidadePassageiros() : int</text>
+<text x="421.0" y="249.0" font-family="Consolas, Menlo, monospace" font-size="13" fill="#111827" xml:space="preserve">+ setCapacidadePassageiros(capacidadePassageiros : int) : void</text>
+<text x="421.0" y="269.0" font-family="Consolas, Menlo, monospace" font-size="13" fill="#111827" xml:space="preserve">+ mover() : void</text>
+<text x="421.0" y="289.0" font-family="Consolas, Menlo, monospace" font-size="13" fill="#111827" xml:space="preserve">+ exibirInformacoes() : void</text>
+<rect x="40.0" y="396.0" width="588.9" height="182.0" fill="#ffffff" stroke="#1f2937" stroke-width="1.5"/>
+<rect x="40.0" y="396.0" width="588.9" height="38.0" fill="#dbeafe" stroke="#1f2937" stroke-width="1.5"/>
+<text x="334.4" y="421.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#111827">Onibus</text>
+<line x1="40.0" y1="466.0" x2="628.9" y2="466.0" stroke="#1f2937" stroke-width="1.5"/>
+<text x="52.0" y="453.0" font-family="Consolas, Menlo, monospace" font-size="13" fill="#111827" xml:space="preserve">- tarifa : double</text>
+<text x="52.0" y="485.0" font-family="Consolas, Menlo, monospace" font-size="13" fill="#111827" xml:space="preserve">+ Onibus(modelo : String, capacidadePassageiros : int, tarifa : double)</text>
+<text x="52.0" y="505.0" font-family="Consolas, Menlo, monospace" font-size="13" fill="#111827" xml:space="preserve">+ getTarifa() : double</text>
+<text x="52.0" y="525.0" font-family="Consolas, Menlo, monospace" font-size="13" fill="#111827" xml:space="preserve">+ setTarifa(tarifa : double) : void</text>
+<text x="52.0" y="545.0" font-family="Consolas, Menlo, monospace" font-size="13" fill="#111827" xml:space="preserve">+ mover() : void</text>
+<text x="52.0" y="565.0" font-family="Consolas, Menlo, monospace" font-size="13" fill="#111827" xml:space="preserve">+ exibirInformacoes() : void</text>
+<rect x="698.9" y="396.0" width="596.8" height="182.0" fill="#ffffff" stroke="#1f2937" stroke-width="1.5"/>
+<rect x="698.9" y="396.0" width="596.8" height="38.0" fill="#dbeafe" stroke="#1f2937" stroke-width="1.5"/>
+<text x="997.3" y="421.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#111827">Bicicleta</text>
+<line x1="698.9" y1="466.0" x2="1295.7" y2="466.0" stroke="#1f2937" stroke-width="1.5"/>
+<text x="710.9" y="453.0" font-family="Consolas, Menlo, monospace" font-size="13" fill="#111827" xml:space="preserve">- tipo : String</text>
+<text x="710.9" y="485.0" font-family="Consolas, Menlo, monospace" font-size="13" fill="#111827" xml:space="preserve">+ Bicicleta(modelo : String, capacidadePassageiros : int, tipo : String)</text>
+<text x="710.9" y="505.0" font-family="Consolas, Menlo, monospace" font-size="13" fill="#111827" xml:space="preserve">+ getTipo() : String</text>
+<text x="710.9" y="525.0" font-family="Consolas, Menlo, monospace" font-size="13" fill="#111827" xml:space="preserve">+ setTipo(tipo : String) : void</text>
+<text x="710.9" y="545.0" font-family="Consolas, Menlo, monospace" font-size="13" fill="#111827" xml:space="preserve">+ mover() : void</text>
+<text x="710.9" y="565.0" font-family="Consolas, Menlo, monospace" font-size="13" fill="#111827" xml:space="preserve">+ exibirInformacoes() : void</text>
+<polygon points="667.9,302.0 657.9,320.0 677.9,320.0" fill="#ffffff" stroke="#1f2937" stroke-width="1.5"/>
+<line x1="667.9" y1="320.0" x2="667.9" y2="358.0" stroke="#1f2937" stroke-width="1.5"/>
+<line x1="334.4" y1="358.0" x2="997.3" y2="358.0" stroke="#1f2937" stroke-width="1.5"/>
+<line x1="334.4" y1="358.0" x2="334.4" y2="396.0" stroke="#1f2937" stroke-width="1.5"/>
+<line x1="997.3" y1="358.0" x2="997.3" y2="396.0" stroke="#1f2937" stroke-width="1.5"/>
+</svg>

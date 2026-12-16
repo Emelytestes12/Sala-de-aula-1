@@ -1,0 +1,16 @@
+classDiagram
+class Pagamento{
+-double valor
++realizarPagamento() void
++exibirComprovante() void
+}
+class PagamentoPix{
+-String chavePix
++realizarPagamento() void
+}
+class PagamentoCartao{
+-int numeroParcelas
++realizarPagamento() void
+}
+Pagamento <|-- PagamentoPix
+Pagamento <|-- PagamentoCartao

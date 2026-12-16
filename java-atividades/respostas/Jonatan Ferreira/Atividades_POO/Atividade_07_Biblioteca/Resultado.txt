@@ -1,0 +1,20 @@
+titulo: Dom Casmurro
+anoPublicacao: 1899
+autor: Machado de Assis
+Prazo: 14 dias
+
+titulo: O Cortiço
+anoPublicacao: 1890
+autor: Aluísio Azevedo
+Prazo: 14 dias
+
+titulo: Ciência Hoje
+anoPublicacao: 2026
+edicao: 1
+Prazo: 7 dias
+
+titulo: Tecnologia
+anoPublicacao: 2026
+edicao: 2
+Prazo: 7 dias
+

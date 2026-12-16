@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net">
+  <diagram name="Atividade 2" id="atividade2">
+    <mxGraphModel dx="1400" dy="1200" grid="1" gridSize="10" page="1" pageWidth="1400" pageHeight="1400" background="#ffffff">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="Animal" value="Animal" style="swimlane;html=1;startSize=44;horizontal=1;fillColor=#ffffff;swimlaneFillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontSize=15;fontStyle=1;align=center;collapsible=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="450" y="40" width="650" height="239" />
+        </mxCell>
+        <mxCell id="Animal-atributos" value="- nome: String&lt;br&gt;- idade: int" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=top;spacing=8;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontSize=13;" vertex="1" parent="Animal">
+          <mxGeometry as="geometry" y="44" width="650" height="60" />
+        </mxCell>
+        <mxCell id="Animal-operacoes" value="+ Animal(nome: String, idade: int)&lt;br&gt;+ getNome(): String&lt;br&gt;+ getIdade(): int&lt;br&gt;+ emitirSom(): void&lt;br&gt;+ exibirDados(): void" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=top;spacing=8;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontSize=13;" vertex="1" parent="Animal">
+          <mxGeometry as="geometry" y="104" width="650" height="135" />
+        </mxCell>
+        <mxCell id="Cachorro" value="Cachorro" style="swimlane;html=1;startSize=44;horizontal=1;fillColor=#ffffff;swimlaneFillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontSize=15;fontStyle=1;align=center;collapsible=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="30" y="650" width="650" height="196" />
+        </mxCell>
+        <mxCell id="Cachorro-atributos" value="- raca: String" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=top;spacing=8;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontSize=13;" vertex="1" parent="Cachorro">
+          <mxGeometry as="geometry" y="44" width="650" height="40" />
+        </mxCell>
+        <mxCell id="Cachorro-operacoes" value="+ Cachorro(nome: String, idade: int, raca: String)&lt;br&gt;+ getRaca(): String&lt;br&gt;+ emitirSom(): void&lt;br&gt;+ exibirDados(): void" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=top;spacing=8;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontSize=13;" vertex="1" parent="Cachorro">
+          <mxGeometry as="geometry" y="84" width="650" height="112" />
+        </mxCell>
+        <mxCell id="Cachorro-heranca" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=0;endSize=20;strokeColor=#000000;strokeWidth=1.5;exitX=0.5;exitY=0;entryX=0.25;entryY=1;" edge="1" parent="1" source="Cachorro" target="Animal">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="Gato" value="Gato" style="swimlane;html=1;startSize=44;horizontal=1;fillColor=#ffffff;swimlaneFillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontSize=15;fontStyle=1;align=center;collapsible=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="720" y="650" width="650" height="196" />
+        </mxCell>
+        <mxCell id="Gato-atributos" value="- cor: String" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=top;spacing=8;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontSize=13;" vertex="1" parent="Gato">
+          <mxGeometry as="geometry" y="44" width="650" height="40" />
+        </mxCell>
+        <mxCell id="Gato-operacoes" value="+ Gato(nome: String, idade: int, cor: String)&lt;br&gt;+ getCor(): String&lt;br&gt;+ emitirSom(): void&lt;br&gt;+ exibirDados(): void" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=top;spacing=8;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontSize=13;" vertex="1" parent="Gato">
+          <mxGeometry as="geometry" y="84" width="650" height="112" />
+        </mxCell>
+        <mxCell id="Gato-heranca" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=0;endSize=20;strokeColor=#000000;strokeWidth=1.5;exitX=0.5;exitY=0;entryX=0.75;entryY=1;" edge="1" parent="1" source="Gato" target="Animal">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

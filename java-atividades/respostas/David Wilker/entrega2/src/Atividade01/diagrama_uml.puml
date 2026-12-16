@@ -1,0 +1,35 @@
+@startuml atividade1
+skinparam classAttributeIconSize 0
+class Funcionario {
+  - nome: String
+  - salario: double
+  + Funcionario(nome: String, salario: double)
+  + calcularSalario(): double
+  + exibirDados(): void
+  + getNome(): String
+  + setNome(nome: String): void
+  + getSalario(): double
+  + setSalario(salario: double): void
+}
+
+class Gerente {
+  - bonus: double
+  + Gerente(nome: String, salario: double, bonus: double)
+  + calcularSalario(): double
+  + exibirDados(): void
+  + getBonus(): double
+  + setBonus(bonus: double): void
+}
+
+class Vendedor {
+  - comissao: double
+  + Vendedor(nome: String, salario: double, comissao: double)
+  + calcularSalario(): double
+  + exibirDados(): void
+  + getComissao(): double
+  + setComissao(comissao: double): void
+}
+
+Funcionario <|-- Gerente
+Funcionario <|-- Vendedor
+@enduml

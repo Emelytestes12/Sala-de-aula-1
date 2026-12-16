@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net">
+  <diagram name="Atividade 9" id="atividade9">
+    <mxGraphModel dx="1400" dy="1200" grid="1" gridSize="10" page="1" pageWidth="1400" pageHeight="1400" background="#ffffff">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="Dispositivo" value="Dispositivo" style="swimlane;html=1;startSize=44;horizontal=1;fillColor=#ffffff;swimlaneFillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontSize=15;fontStyle=1;align=center;collapsible=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="450" y="40" width="650" height="262" />
+        </mxCell>
+        <mxCell id="Dispositivo-atributos" value="- marca: String&lt;br&gt;- ligado: boolean" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=top;spacing=8;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontSize=13;" vertex="1" parent="Dispositivo">
+          <mxGeometry as="geometry" y="44" width="650" height="60" />
+        </mxCell>
+        <mxCell id="Dispositivo-operacoes" value="+ Dispositivo(marca: String, ligado: boolean)&lt;br&gt;+ getMarca(): String&lt;br&gt;+ getLigado(): boolean&lt;br&gt;+ ligar(): void&lt;br&gt;+ desligar(): void&lt;br&gt;+ exibirEstado(): void" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=top;spacing=8;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontSize=13;" vertex="1" parent="Dispositivo">
+          <mxGeometry as="geometry" y="104" width="650" height="158" />
+        </mxCell>
+        <mxCell id="Televisao" value="Televisao" style="swimlane;html=1;startSize=44;horizontal=1;fillColor=#ffffff;swimlaneFillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontSize=15;fontStyle=1;align=center;collapsible=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="30" y="650" width="650" height="173" />
+        </mxCell>
+        <mxCell id="Televisao-atributos" value="- canal: int" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=top;spacing=8;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontSize=13;" vertex="1" parent="Televisao">
+          <mxGeometry as="geometry" y="44" width="650" height="40" />
+        </mxCell>
+        <mxCell id="Televisao-operacoes" value="+ Televisao(marca: String, ligado: boolean, canal: int)&lt;br&gt;+ getCanal(): int&lt;br&gt;+ ligar(): void" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=top;spacing=8;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontSize=13;" vertex="1" parent="Televisao">
+          <mxGeometry as="geometry" y="84" width="650" height="89" />
+        </mxCell>
+        <mxCell id="Televisao-heranca" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=0;endSize=20;strokeColor=#000000;strokeWidth=1.5;exitX=0.5;exitY=0;entryX=0.25;entryY=1;" edge="1" parent="1" source="Televisao" target="Dispositivo">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="Computador" value="Computador" style="swimlane;html=1;startSize=44;horizontal=1;fillColor=#ffffff;swimlaneFillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontSize=15;fontStyle=1;align=center;collapsible=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="720" y="650" width="650" height="173" />
+        </mxCell>
+        <mxCell id="Computador-atributos" value="- sistemaOperacional: String" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=top;spacing=8;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontSize=13;" vertex="1" parent="Computador">
+          <mxGeometry as="geometry" y="44" width="650" height="40" />
+        </mxCell>
+        <mxCell id="Computador-operacoes" value="+ Computador(marca: String, ligado: boolean, sistemaOperacional: String)&lt;br&gt;+ getSistemaOperacional(): String&lt;br&gt;+ ligar(): void" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=top;spacing=8;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontSize=13;" vertex="1" parent="Computador">
+          <mxGeometry as="geometry" y="84" width="650" height="89" />
+        </mxCell>
+        <mxCell id="Computador-heranca" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=0;endSize=20;strokeColor=#000000;strokeWidth=1.5;exitX=0.5;exitY=0;entryX=0.75;entryY=1;" edge="1" parent="1" source="Computador" target="Dispositivo">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

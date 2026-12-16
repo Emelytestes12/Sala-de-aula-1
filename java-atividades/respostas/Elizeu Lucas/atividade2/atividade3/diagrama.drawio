@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net">
+  <diagram name="Atividade 3" id="atividade3">
+    <mxGraphModel dx="1400" dy="1200" grid="1" gridSize="10" page="1" pageWidth="1400" pageHeight="1400" background="#ffffff">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="Veiculo" value="Veiculo" style="swimlane;html=1;startSize=44;horizontal=1;fillColor=#ffffff;swimlaneFillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontSize=15;fontStyle=1;align=center;collapsible=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="450" y="40" width="650" height="284" />
+        </mxCell>
+        <mxCell id="Veiculo-atributos" value="- marca: String&lt;br&gt;- modelo: String&lt;br&gt;- ano: int" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=top;spacing=8;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontSize=13;" vertex="1" parent="Veiculo">
+          <mxGeometry as="geometry" y="44" width="650" height="82" />
+        </mxCell>
+        <mxCell id="Veiculo-operacoes" value="+ Veiculo(marca: String, modelo: String, ano: int)&lt;br&gt;+ getMarca(): String&lt;br&gt;+ getModelo(): String&lt;br&gt;+ getAno(): int&lt;br&gt;+ ligar(): void&lt;br&gt;+ exibirInformacoes(): void" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=top;spacing=8;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontSize=13;" vertex="1" parent="Veiculo">
+          <mxGeometry as="geometry" y="126" width="650" height="158" />
+        </mxCell>
+        <mxCell id="Carro" value="Carro" style="swimlane;html=1;startSize=44;horizontal=1;fillColor=#ffffff;swimlaneFillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontSize=15;fontStyle=1;align=center;collapsible=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="30" y="650" width="650" height="196" />
+        </mxCell>
+        <mxCell id="Carro-atributos" value="- numeroPortas: int" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=top;spacing=8;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontSize=13;" vertex="1" parent="Carro">
+          <mxGeometry as="geometry" y="44" width="650" height="40" />
+        </mxCell>
+        <mxCell id="Carro-operacoes" value="+ Carro(marca: String, modelo: String, ano: int, numeroPortas: int)&lt;br&gt;+ getNumeroPortas(): int&lt;br&gt;+ ligar(): void&lt;br&gt;+ exibirInformacoes(): void" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=top;spacing=8;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontSize=13;" vertex="1" parent="Carro">
+          <mxGeometry as="geometry" y="84" width="650" height="112" />
+        </mxCell>
+        <mxCell id="Carro-heranca" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=0;endSize=20;strokeColor=#000000;strokeWidth=1.5;exitX=0.5;exitY=0;entryX=0.25;entryY=1;" edge="1" parent="1" source="Carro" target="Veiculo">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="Moto" value="Moto" style="swimlane;html=1;startSize=44;horizontal=1;fillColor=#ffffff;swimlaneFillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontSize=15;fontStyle=1;align=center;collapsible=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="720" y="650" width="650" height="196" />
+        </mxCell>
+        <mxCell id="Moto-atributos" value="- cilindros: int" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=top;spacing=8;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontSize=13;" vertex="1" parent="Moto">
+          <mxGeometry as="geometry" y="44" width="650" height="40" />
+        </mxCell>
+        <mxCell id="Moto-operacoes" value="+ Moto(marca: String, modelo: String, ano: int, cilindros: int)&lt;br&gt;+ getCilindros(): int&lt;br&gt;+ ligar(): void&lt;br&gt;+ exibirInformacoes(): void" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=top;spacing=8;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontSize=13;" vertex="1" parent="Moto">
+          <mxGeometry as="geometry" y="84" width="650" height="112" />
+        </mxCell>
+        <mxCell id="Moto-heranca" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=0;endSize=20;strokeColor=#000000;strokeWidth=1.5;exitX=0.5;exitY=0;entryX=0.75;entryY=1;" edge="1" parent="1" source="Moto" target="Veiculo">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

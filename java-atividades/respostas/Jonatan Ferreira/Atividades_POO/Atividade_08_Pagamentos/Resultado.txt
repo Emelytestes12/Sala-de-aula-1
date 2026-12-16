@@ -1,0 +1,8 @@
+Pagamento via Pix realizado
+Valor: R$ 150.00
+chavePix: exemplo@pix.com
+
+Pagamento via cartão realizado
+Valor: R$ 600.00
+numeroParcelas: 3
+

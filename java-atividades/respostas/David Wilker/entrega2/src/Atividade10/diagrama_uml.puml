@@ -1,0 +1,35 @@
+@startuml diagrama_uml
+skinparam classAttributeIconSize 0
+class Transporte {
+  - modelo: String
+  - capacidadePassageiros: int
+  + Transporte(modelo: String, capacidadePassageiros: int)
+  + mover(): void
+  + exibirInformacoes(): void
+  + getModelo(): String
+  + setModelo(modelo: String): void
+  + getCapacidadePassageiros(): int
+  + setCapacidadePassageiros(capacidadePassageiros: int): void
+}
+
+class Onibus {
+  - tarifa: double
+  + Onibus(modelo: String, capacidadePassageiros: int, tarifa: double)
+  + mover(): void
+  + exibirInformacoes(): void
+  + getTarifa(): double
+  + setTarifa(tarifa: double): void
+}
+
+class Bicicleta {
+  - tipo: String
+  + Bicicleta(modelo: String, capacidadePassageiros: int, tipo: String)
+  + mover(): void
+  + exibirInformacoes(): void
+  + getTipo(): String
+  + setTipo(tipo: String): void
+}
+
+Transporte <|-- Onibus
+Transporte <|-- Bicicleta
+@enduml

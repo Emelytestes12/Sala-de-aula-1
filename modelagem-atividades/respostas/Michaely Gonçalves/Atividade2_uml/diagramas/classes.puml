@@ -1,0 +1,36 @@
+@startuml
+skinparam classAttributeIconSize 0
+
+class Livro {
+  - titulo : String
+  - autor : String
+  - isbn : String
+  + consultarDados() : void
+  + atualizarCadastro() : void
+}
+
+class Exemplar {
+  - codigo : int
+  - disponivel : boolean
+  + verificarDisponibilidade() : boolean
+  + alterarStatus() : void
+}
+
+class Usuario {
+  - nome : String
+  - matricula : String
+  + consultarLivros() : void
+  + verificarSituacao() : boolean
+}
+
+class Emprestimo {
+  - dataEmprestimo : Date
+  - dataDevolucao : Date
+  + registrarEmprestimo() : void
+  + registrarDevolucao() : void
+}
+
+Livro "1" *-- "1..*" Exemplar : possui
+Usuario "1" -- "0..*" Emprestimo : realiza
+Exemplar "1" -- "0..*" Emprestimo : refere-se
+@enduml

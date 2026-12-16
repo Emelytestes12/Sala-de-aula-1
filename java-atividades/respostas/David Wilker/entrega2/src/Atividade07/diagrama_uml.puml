@@ -1,0 +1,35 @@
+@startuml diagrama_uml
+skinparam classAttributeIconSize 0
+class MaterialBiblioteca {
+  - titulo: String
+  - anoPublicacao: int
+  + MaterialBiblioteca(titulo: String, anoPublicacao: int)
+  + exibirInformacoes(): void
+  + calcularPrazoEmprestimo(): int
+  + getTitulo(): String
+  + setTitulo(titulo: String): void
+  + getAnoPublicacao(): int
+  + setAnoPublicacao(anoPublicacao: int): void
+}
+
+class Livro {
+  - autor: String
+  + Livro(titulo: String, anoPublicacao: int, autor: String)
+  + calcularPrazoEmprestimo(): int
+  + exibirInformacoes(): void
+  + getAutor(): String
+  + setAutor(autor: String): void
+}
+
+class Revista {
+  - edicao: int
+  + Revista(titulo: String, anoPublicacao: int, edicao: int)
+  + calcularPrazoEmprestimo(): int
+  + exibirInformacoes(): void
+  + getEdicao(): int
+  + setEdicao(edicao: int): void
+}
+
+MaterialBiblioteca <|-- Livro
+MaterialBiblioteca <|-- Revista
+@enduml

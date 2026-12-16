@@ -1,0 +1,24 @@
+Nome: Notebook
+Preço original: R$ 3000.00
+Desconto: R$ 300.00
+Preço final: R$ 2700.00
+garantiaMeses: 12
+
+Nome: Monitor
+Preço original: R$ 800.00
+Desconto: R$ 80.00
+Preço final: R$ 720.00
+garantiaMeses: 12
+
+Nome: Arroz
+Preço original: R$ 25.00
+Desconto: R$ 1.25
+Preço final: R$ 23.75
+dataValidade: 10/05/2027
+
+Nome: Feijão
+Preço original: R$ 10.00
+Desconto: R$ 0.50
+Preço final: R$ 9.50
+dataValidade: 20/06/2027
+

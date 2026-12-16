@@ -1,0 +1,17 @@
+classDiagram
+class Produto{
+-String nome
+-double preco
++calcularDesconto() double
++exibirProduto() void
+}
+class ProdutoEletronico{
+-int garantiaMeses
++calcularDesconto() double
+}
+class ProdutoAlimenticio{
+-String dataValidade
++calcularDesconto() double
+}
+Produto <|-- ProdutoEletronico
+Produto <|-- ProdutoAlimenticio

@@ -1,0 +1,18 @@
+classDiagram
+class Dispositivo{
+-String marca
+-boolean ligado
++ligar() void
++desligar() void
++exibirEstado() void
+}
+class Televisao{
+-int canal
++ligar() void
+}
+class Computador{
+-String sistemaOperacional
++ligar() void
+}
+Dispositivo <|-- Televisao
+Dispositivo <|-- Computador

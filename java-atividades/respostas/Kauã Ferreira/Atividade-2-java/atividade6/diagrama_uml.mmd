@@ -1,0 +1,17 @@
+classDiagram
+class FormaGeometrica{
+<<abstract>>
++calcularArea()* double
++exibirResultado() void
+}
+class Circulo{
+-double raio
++calcularArea() double
+}
+class Retangulo{
+-double base
+-double altura
++calcularArea() double
+}
+FormaGeometrica <|-- Circulo
+FormaGeometrica <|-- Retangulo

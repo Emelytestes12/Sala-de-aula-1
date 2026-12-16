@@ -1,0 +1,12 @@
+QUESTÕES OBJETIVAS — ATIVIDADES 11 A 20
+
+11. B — Uma classe é um modelo que define atributos e comportamentos de objetos.
+12. C — Encapsulamento: o saldo é protegido e alterado por métodos controlados.
+13. E — Herança: Professor e Aluno herdam atributos da classe Pessoa.
+14. A — Polimorfismo: uma mesma operação pode apresentar comportamentos diferentes conforme o objeto.
+15. D — UML é uma linguagem visual padronizada para especificar, visualizar e documentar sistemas.
+16. B — Os símbolos +, - e # representam público, privado e protegido, respectivamente.
+17. C — Os atributos são privados e os métodos são públicos (considerando o sinal + pretendido na representação dos métodos).
+18. A — A multiplicidade é 1 para 0..*: cada empréstimo pertence a um usuário, que pode ter zero ou vários empréstimos.
+19. E — Casos de uso representam funcionalidades e atores; classes representam classes e relacionamentos; sequência representa interações ao longo do tempo.
+20. B — Cachorro herda de Animal e sobrescreve emitirSom(), exibindo "Au au!".

@@ -1,0 +1,10 @@
+Ana - Saldo: R$ 1095.00
+Saque inválido ou saldo insuficiente!
+Depósito inválido!
+Saque inválido!
+Ana - Saldo: R$ 1095.00
+
+Pedro - Saldo: R$ 550.00
+Saque inválido ou saldo insuficiente!
+Pedro - Saldo: R$ 550.00
+

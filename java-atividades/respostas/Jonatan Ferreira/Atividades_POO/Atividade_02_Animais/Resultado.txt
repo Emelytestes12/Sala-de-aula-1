@@ -1,0 +1,10 @@
+nome: Rex
+idade: 3
+raca: Labrador
+Au au!
+
+nome: Luna
+idade: 2
+cor: Branca
+Miau!
+

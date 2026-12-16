@@ -1,0 +1,19 @@
+classDiagram
+class ContaBancaria{
+-String titular
+-double saldo
++depositar(double valor) void
++sacar(double valor) void
++exibirSaldo() void
+#setSaldo(double) void
+}
+class ContaCorrente{
+-double taxaSaque
++sacar(double valor) void
+}
+class ContaPoupanca{
+-double taxaRendimento
++sacar(double valor) void
+}
+ContaBancaria <|-- ContaCorrente
+ContaBancaria <|-- ContaPoupanca

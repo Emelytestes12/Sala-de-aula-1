@@ -1,0 +1,17 @@
+classDiagram
+class Animal{
+-String nome
+-int idade
++emitirSom() void
++exibirDados() void
+}
+class Cachorro{
+-String raca
++emitirSom() void
+}
+class Gato{
+-String cor
++emitirSom() void
+}
+Animal <|-- Cachorro
+Animal <|-- Gato

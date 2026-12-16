@@ -1,0 +1,27 @@
+classDiagram
+    class Pagamento {
+        -valor : double
+        +Pagamento(valor : double)
+        +getValor() : double
+        +setValor(valor : double) : void
+        +realizarPagamento() : void
+        +emitirComprovante() : void
+    }
+    class PagamentoPix {
+        -chavePix : String
+        +PagamentoPix(valor : double, chavePix : String)
+        +getChavePix() : String
+        +setChavePix(chavePix : String) : void
+        +realizarPagamento() : void
+        +emitirComprovante() : void
+    }
+    class PagamentoCartao {
+        -numeroParcelas : int
+        +PagamentoCartao(valor : double, numeroParcelas : int)
+        +getNumeroParcelas() : int
+        +setNumeroParcelas(n : int) : void
+        +realizarPagamento() : void
+        +emitirComprovante() : void
+    }
+    Pagamento <|-- PagamentoPix
+    Pagamento <|-- PagamentoCartao

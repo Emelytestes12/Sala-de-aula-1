@@ -1,0 +1,19 @@
+public class Gerente extends Funcionario {
+    private double bonus;
+
+    public Gerente(String nome, double salario, double bonus) {
+        super(nome, salario);
+        this.bonus = bonus;
+    }
+
+    @Override
+    public double calcularSalario() {
+        return getSalario() + bonus;
+    }
+
+    @Override
+    public void exibirDados() {
+        super.exibirDados();
+        System.out.printf("Bônus: R$ %.2f%n", bonus);
+    }
+}

@@ -1,0 +1,12 @@
+marca: Fiat
+modelo: Argo
+ano: 2024
+numeroPortas: 4
+Carro ligado!
+
+marca: Kawasaki
+modelo: Z400
+ano: 2023
+cilindros: 2
+Moto ligada!
+

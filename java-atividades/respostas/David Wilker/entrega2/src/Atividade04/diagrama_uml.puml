@@ -1,0 +1,35 @@
+@startuml diagrama_uml
+skinparam classAttributeIconSize 0
+class Produto {
+  - nome: String
+  - preco: double
+  + Produto(nome: String, preco: double)
+  + calcularDesconto(): double
+  + exibirProduto(): void
+  + getNome(): String
+  + setNome(nome: String): void
+  + getPreco(): double
+  + setPreco(preco: double): void
+}
+
+class ProdutoEletronico {
+  - garantiaMeses: int
+  + ProdutoEletronico(nome: String, preco: double, garantiaMeses: int)
+  + calcularDesconto(): double
+  + exibirProduto(): void
+  + getGarantiaMeses(): int
+  + setGarantiaMeses(garantiaMeses: int): void
+}
+
+class ProdutoAlimenticio {
+  - dataValidade: String
+  + ProdutoAlimenticio(nome: String, preco: double, dataValidade: String)
+  + calcularDesconto(): double
+  + exibirProduto(): void
+  + getDataValidade(): String
+  + setDataValidade(dataValidade: String): void
+}
+
+Produto <|-- ProdutoEletronico
+Produto <|-- ProdutoAlimenticio
+@enduml

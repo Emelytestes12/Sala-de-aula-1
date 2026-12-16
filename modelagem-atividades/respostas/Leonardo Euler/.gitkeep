@@ -1,0 +1,182 @@
+# Atividade 1 — Engenharia de Requisitos
+
+---
+
+## Estudo de Caso 1 — Conecta Campus
+
+### 1. Concepção
+* **Problema a ser resolvido:** A fragmentação dos serviços e comunicações acadêmicas da universidade, agravada pela lentidão e baixa usabilidade do sistema legado utilizado atualmente pelos estudantes.
+* **Principal objetivo:** Desenvolver uma plataforma centralizada, ágil, intuitiva e segura para integrar a comunicação institucional e facilitar o acesso às informações e materiais acadêmicos entre alunos, professores e coordenação.
+
+---
+
+### 2. Elicitação
+
+#### Principais Stakeholders
+* **Alunos:** Usuários finais que buscam praticidade para consultar notas, horários, materiais e avisos.
+* **Professores:** Usuários produtores de conteúdo que precisam disponibilizar materiais didáticos e comunicados às suas turmas.
+* **Coordenação Acadêmica:** Responsável pela gestão administrativa e divulgação de eventos e informes institucionais.
+* **Equipe de TI / Infraestrutura da Universidade:** Responsável pela integração com o banco de dados acadêmico legado, autenticação institucional e hospedagem.
+* **Equipe de Desenvolvimento:** Responsável pela análise de viabilidade técnica, arquitetura e entrega da primeira versão dentro do prazo.
+
+#### Técnicas de Elicitação
+1. **Questionários / Surveys:**
+   * *Como seria aplicada:* Elaboração de um formulário online estruturado com perguntas objetivas e abertas, enviado a uma amostra representativa de alunos de diferentes cursos. O objetivo é mapear em larga escala as principais reclamações sobre o sistema atual (lentidão, navegação confusa) e priorizar as funcionalidades mais acessadas no dia a dia.
+2. **Workshops de Requisitos (JAD — Joint Application Design):**
+   * *Como seria aplicada:* Realização de uma reunião facilitada reunindo representantes dos alunos, professores, coordenação e equipe técnica. Durante a sessão, os participantes colaboram para desenhar os fluxos principais e negociar conflitos de escopo em tempo real (como decidir pelo adiamento do chat para não comprometer o lançamento da primeira versão).
+3. **Entrevistas Semi-estruturadas:**
+   * *Como seria aplicada:* Conversas individuais com membros da coordenação e docentes para compreender detalhadamente as regras de publicação de documentos, permissões de acesso e prazos acadêmicos.
+
+---
+
+### 3. Análise e Modelagem
+
+#### Requisitos Funcionais (RF)
+* **RF01 — Autenticação Institucional:** O sistema deve exigir que alunos, professores e coordenadores realizem login utilizando suas credenciais institucionais antes de acessar qualquer funcionalidade interna.
+* **RF02 — Consulta de Notas:** O sistema deve permitir que o aluno autenticado visualize suas notas parciais e finais organizadas por disciplina e semestre letivo.
+* **RF03 — Consulta de Grade Horária:** O sistema deve exibir os horários das aulas do aluno, informando dias da semana, horários de início/término, nome da disciplina e sala/bloco.
+* **RF04 — Publicação de Materiais Didáticos:** O sistema deve permitir que professores façam upload de arquivos (PDF, slides, documentos) e links organizados por disciplina e turma.
+* **RF05 — Publicação de Comunicados Docentes:** O sistema deve permitir que professores criem e publiquem avisos específicos para as turmas sob sua responsabilidade.
+* **RF06 — Divulgação de Eventos e Avisos Gerais:** O sistema deve permitir que a coordenação publique eventos acadêmicos e comunicados institucionais visíveis para todos os usuários autenticados.
+
+#### Requisitos Não Funcionais (RNF)
+* **RNF01 — Segurança de Acesso e Dados:** O sistema deve restringir o acesso a dados acadêmicos apenas a usuários autenticados com controle de perfil (RBAC) e criptografar todo o tráfego de rede.
+* **RNF02 — Desempenho de Consulta:** O sistema deve responder às consultas de notas e horários em tempo inferior a 2 segundos sob carga normal de acesso.
+* **RNF03 — Usabilidade e Responsividade:** A interface deve ser responsiva para dispositivos móveis e desktops, permitindo que tarefas básicas sejam concluídas sem necessidade de treinamento prévio.
+
+---
+
+### 4. Negociação (Classificação MoSCoW)
+
+| Classificação | Requisitos / Funcionalidades | Justificativa |
+| :--- | :--- | :--- |
+| **Must have** *(Indispensável)* | • Autenticação institucional (RF01)<br>• Consulta de notas e horários (RF02, RF03)<br>• Publicação de materiais e comunicados por professores (RF04, RF05)<br>• Divulgação de avisos e eventos pela coordenação (RF06) | Constituem o Produto Mínimo Viável (MVP). Sem essas entregas, o sistema não cumpre a exigência legal/institucional de segurança nem resolve as dores centrais de centralização e acesso acadêmico. |
+| **Should have** *(Importante)* | • Notificações push/in-app para novos avisos, notas e materiais publicados | Melhora significativamente o engajamento e evita que os alunos percam prazos, mas o sistema permanece plenamente funcional caso seja entregue logo após a primeira versão. |
+| **Could have** *(Desejável)* | • Exportação da grade horária e calendário de eventos para agendas externas (Google Calendar / iCal) | É um diferencial de conveniência interessante para os alunos, mas não é crítico para o funcionamento acadêmico e só deve ser feito se sobrar tempo no cronograma. |
+| **Won't have** *(Não será feito agora)* | • Chat em tempo real entre alunos e professores | Apesar do pedido de alguns docentes, exige infraestrutura de mensageria em tempo real, histórico e moderação, o que elevaria o risco de atraso na entrega da primeira versão. |
+
+---
+
+### 5. Especificação de Requisitos Não Funcionais
+
+| Requisito Especificado | Critério Objetivo de Avaliação | Como Testar / Verificar |
+| :--- | :--- | :--- |
+| **RNF01 — Desempenho (Rapidez):** O sistema deve carregar a tela inicial e retornar consultas de notas e horários em no máximo **2,0 segundos** para 95% das requisições, suportando até **1.000 usuários simultâneos**. | Tempo de resposta $\le 2,0\text{s}$ com 1.000 conexões concorrentes. | **Teste de Carga e Estresse:** Utilizar ferramentas como *Apache JMeter* ou *k6* simulando 1.000 usuários virtuais realizando login e consultando notas simultaneamente, verificando o percentil 95 (p95) do tempo de resposta. |
+| **RNF02 — Segurança:** Toda comunicação cliente-servidor deve ocorrer via protocolo **HTTPS (TLS 1.2+)**; senhas devem ser armazenadas com hash seguro (*bcrypt* ou *Argon2*) e requisições não autenticadas a endpoints internos devem retornar erro HTTP 401/403. | 100% das rotas protegidas bloqueando acesso anônimo e tráfego criptografado. | **Teste de Segurança e Penetração (Pentest básico):** Tentar acessar URLs internas diretamente sem token de sessão (via *Postman* ou *cURL*), inspecionar pacotes de rede e realizar varredura automatizada com *OWASP ZAP*. |
+| **RNF03 — Usabilidade (Facilidade de Uso):** Um aluno sem treinamento prévio deve conseguir realizar login, visualizar suas notas e baixar um material de aula em no máximo **3 cliques** a partir da tela inicial, com taxa de sucesso igual ou superior a **90%**. | $\le 3$ cliques por tarefa e $\ge 90\%$ de conclusão sem ajuda. | **Teste de Usabilidade Moderado:** Selecionar um grupo de 10 alunos que nunca viram o sistema, solicitar que executem as tarefas no protótipo/sistema cronometrando o tempo, contando cliques e registrando dúvidas ou erros. |
+
+---
+
+### 6. Validação
+
+1. **Prototipação Navegável (Wireframes Interativos):**
+   * *Como seria aplicada:* A equipe cria um protótipo clicável de média fidelidade (ex: no *Figma*) simulando as jornadas do aluno, do professor e da coordenação. Os representantes de cada grupo testam os fluxos antes da codificação, permitindo identificar rapidamente campos faltantes, menus confusos ou regras de negócio mal interpretadas.
+2. **Revisão Estruturada de Requisitos (Walkthrough):**
+   * *Como seria aplicada:* Realização de uma sessão de leitura guiada da especificação de requisitos com representantes da coordenação, professores e alunos. A equipe apresenta cada requisito e seus critérios de aceitação, validando se há ambiguidades, contradições ou omissões em relação às regras da universidade.
+
+---
+---
+
+## Estudo de Caso 2 — PetCare
+
+### 1. Elicitação e Stakeholders
+
+#### Principais Stakeholders e suas Necessidades
+* **Tutores dos Animais:** Clientes da clínica; precisam agendar consultas de forma prática pelo celular e receber lembretes automáticos para não perderem datas de vacinação dos pets.
+* **Veterinários:** Profissionais clínicos; precisam acessar rapidamente o histórico médico completo do animal (consultas anteriores, vacinas e alergias) e registrar diagnósticos, tratamentos e prescrições durante o atendimento.
+* **Recepção / Atendentes:** Equipe operacional; precisa visualizar a agenda geral, controlar horários disponíveis e confirmar ou cancelar consultas sem depender exclusivamente de telefone e WhatsApp.
+* **Gerência:** Responsável pelo acompanhamento operacional; precisa visualizar relatórios quantitativos sobre os atendimentos realizados para apoiar decisões administrativas.
+* **Proprietário da Clínica:** Patrocinador do projeto; busca um sistema rápido, seguro e fácil de usar, garantindo que a primeira versão seja entregue dentro do prazo máximo de 4 meses e do orçamento disponível.
+
+#### Técnicas de Elicitação
+1. **Observação Direta (Job Shadowing):**
+   * *Justificativa:* Como o processo atual ocorre de forma informal (telefone, WhatsApp e fichas de papel separadas), acompanhar a rotina da recepção e dos veterinários durante o atendimento real permite identificar gargalos ocultos, exceções de agendamento e informações críticas que os usuários poderiam esquecer de mencionar em uma entrevista.
+2. **Análise de Documentos e Artefatos Legados:**
+   * *Justificativa:* Examinar as fichas clínicas físicas, carteirinhas de vacinação e planilhas existentes garante que nenhum dado médico obrigatório (peso, espécie, lote de vacina, posologia de medicamentos) seja omitido na modelagem do prontuário eletrônico.
+3. **Entrevistas Estruturadas:**
+   * *Justificativa:* Permitem alinhar diretamente com o proprietário e o gerente as métricas exatas esperadas nos relatórios gerenciais, além de validar restrições de orçamento e prazo de 4 meses.
+
+---
+
+### 2. Análise e Especificação de Requisitos
+
+#### Requisitos Funcionais (RF)
+* **RF01 — Cadastro de Tutores e Animais:** O sistema deve permitir cadastrar, consultar e atualizar os dados dos tutores (nome, CPF, telefone, e-mail) e de seus animais (nome, espécie, raça, data de nascimento, peso e histórico de alergias).
+* **RF02 — Agendamento de Consultas pelo Tutor:** O sistema deve permitir que o tutor autenticado selecione seu animal, o serviço desejado, a data e um horário disponível para solicitar o agendamento de uma consulta pelo aplicativo móvel.
+* **RF03 — Controle e Gestão de Agenda (Recepção):** O sistema deve permitir que a recepção visualize a agenda consolidada da clínica, bloqueie horários indisponíveis, confirme solicitações de agendamento ou realize cancelamentos/reagendamentos.
+* **RF04 — Consulta e Registro de Prontuário Eletrônico:** O sistema deve permitir que veterinários pesquisem o histórico clínico completo de um animal e registrem novos atendimentos contendo anamnese, diagnóstico, tratamento indicado, vacinas aplicadas e medicamentos prescritos.
+* **RF05 — Lembretes Automáticos de Vacinação:** O sistema deve enviar notificações automáticas aos tutores (via push ou e-mail) com antecedência de 7 dias e 1 dia em relação à data prevista para reforço de vacinas cadastradas no prontuário.
+* **RF06 — Relatórios Gerenciais de Atendimento:** O sistema deve gerar relatórios filtráveis por período (data inicial e final) exibindo a quantidade total de atendimentos realizados, segmentados por veterinário e tipo de serviço.
+
+#### Requisitos Não Funcionais (RNF)
+* **RNF01 — Desempenho de Busca Clínica:** A busca pelo prontuário de um animal (por nome do pet ou CPF/nome do tutor) deve retornar os resultados em até 1,5 segundo.
+* **RNF02 — Segurança, Privacidade e Conformidade (LGPD):** O sistema deve controlar o acesso por perfis (Tutor, Recepção, Veterinário, Gerente), criptografar dados em trânsito e repouso, e realizar backups diários automatizados.
+* **RNF03 — Usabilidade e Prazo de Entrega:** O sistema deve possuir interface intuitiva para uso em dispositivos móveis (tutores) e navegadores web (equipe interna), devendo ter sua primeira versão concluída e implantada em até 4 meses.
+
+---
+
+### 3. Negociação com MoSCoW
+
+| Classificação | Funcionalidades | Justificativa |
+| :--- | :--- | :--- |
+| **Must have** *(Indispensável)* | • Cadastro de tutores e animais (RF01)<br>• Agendamento pelo celular (RF02)<br>• Controle, confirmação e cancelamento de agenda pela recepção (RF03)<br>• Prontuário eletrônico para consulta e registro pelo veterinário (RF04) | Resolvem diretamente os problemas críticos da clínica: eliminam a desorganização das fichas físicas e substituem o fluxo manual caótico de agendamentos por telefone/WhatsApp, sendo viáveis dentro de 4 meses. |
+| **Should have** *(Importante)* | • Lembretes automáticos de vacinação (RF05)<br>• Relatórios gerenciais de atendimentos (RF06) | Agregam alto valor para a fidelização de clientes (retorno de vacinas) e para a gestão do negócio, sendo relativamente simples de implementar após o núcleo de agenda e prontuário estar pronto. |
+| **Could have** *(Desejável)* | • **Pagamento pelo aplicativo** | Embora traga comodidade, exige integração com gateways de pagamento, tratamento de estornos, conciliação financeira e rigorosos requisitos de segurança (PCI-DSS). Como a clínica já recebe presencialmente após a consulta, pode ser adiado para não estourar o prazo de 4 meses. |
+| **Won't have** *(Não será feito agora)* | • **Chat com o veterinário**<br>• **Área para publicação de fotos dos animais** | **Chat:** Gera risco jurídico/clínico (diagnóstico remoto sem exame físico) e sobrecarga aos veterinários fora do horário de consulta.<br>**Área de fotos:** Funcionalidade de rede social que não resolve problemas clínicos nem administrativos e consumiria tempo precioso de desenvolvimento e armazenamento. |
+
+---
+
+### 4. Especificação de Requisitos Não Funcionais
+
+| Requisito Especificado | Critério Objetivo de Avaliação | Forma de Verificação / Teste |
+| :--- | :--- | :--- |
+| **RNF01 — Rapidez (Desempenho):** O sistema deve exibir a grade de horários disponíveis e carregar o histórico clínico completo de um animal em no máximo **1,5 segundo** em conexões 4G ou banda larga padrão. | Tempo de carregamento $\le 1,5\text{s}$ para 95% das operações de leitura. | **Teste de Performance Automatizado:** Executar scripts de benchmark (*k6* ou *Lighthouse*) simulando consultas simultâneas ao banco de prontuários (com base populada de 5.000 animais) e medir o tempo de resposta da API e renderização da tela. |
+| **RNF02 — Segurança (Proteção de Dados e Acesso):** O acesso ao sistema deve exigir autenticação individual com senhas criptografadas (*Argon2/bcrypt*), tráfego via **HTTPS (TLS 1.2+)**, bloqueio de acesso a prontuários por usuários que não sejam veterinários e backups automáticos a cada **24 horas**. | Zero falhas de autorização entre perfis e 100% de integridade na restauração de backups. | **Teste de Controle de Acesso e Recuperação:** Tentar acessar endpoints de prontuário logado como "Tutor" ou "Recepção" (esperando bloqueio HTTP 403) e realizar um teste prático de restauração do banco de dados a partir do arquivo de backup diário. |
+| **RNF03 — Facilidade de Uso (Usabilidade):** Um tutor sem treinamento deve conseguir agendar uma consulta pelo celular em até **2 minutos** e no máximo **4 passos**; um recepcionista deve confirmar ou cancelar um agendamento em no máximo **2 cliques**. | Tempo $\le 2\text{ min}$, $\le 4$ passos para o tutor e $\le 2$ cliques para a recepção, com taxa de sucesso $\ge 90\%$. | **Teste de Usabilidade com Usuários Reais:** Convidar 5 clientes da clínica e 2 recepcionistas para executarem as tarefas em ambiente de homologação sem instruções prévias, cronometrando o tempo e observando eventuais dificuldades na interface. |
+
+---
+
+### 5. Validação dos Requisitos
+
+1. **Prototipação Interativa (Wireframes / Mockups Clicáveis):**
+   * *Como ajuda:* Antes de escrever código, a equipe constrói as telas navegáveis do aplicativo do tutor, da agenda da recepção e do prontuário do veterinário. Ao testar o fluxo com cada stakeholder, é possível identificar **omissões** (ex: um campo essencial na ficha de vacinação que faltou) e **divergências** (ex: o veterinário esperava ver o peso histórico em gráfico, enquanto a equipe especificou apenas em texto) a um custo muito baixo.
+2. **Revisão de Requisitos com Checklists e Critérios de Aceitação (Walkthrough):**
+   * *Como ajuda:* Reunião formal entre a equipe de requisitos, o proprietário, o gerente e representantes da clínica para revisar cada requisito documentado frente a um checklist de qualidade (clareza, testabilidade, ausência de ambiguidade). Isso garante que regras de negócio críticas — como política de cancelamento de consultas ou permissões de edição de prontuário — estejam perfeitamente alinhadas antes do desenvolvimento.
+
+---
+
+### 6. Desafio — Priorização da Primeira Versão (5 Funcionalidades)
+
+Diante da restrição orçamentária de apenas **cinco funcionalidades** para a primeira versão e do prazo de 4 meses, as escolhas prioritárias são:
+
+#### 1. Cadastro de Tutores e Animais
+* **Qual necessidade atende:** Centraliza e padroniza os dados cadastrais dos clientes e dos pets, substituindo anotações soltas.
+* **Quem será beneficiado:** Recepção, veterinários e tutores.
+* **Por que deve fazer parte da v1:** É o alicerce estrutural do sistema; sem o cadastro único de clientes e animais, não é possível vincular agendamentos nem históricos médicos.
+
+#### 2. Controle de Horários e Agenda (Recepção)
+* **Qual necessidade atende:** Permite visualizar horários livres e ocupados, além de confirmar ou cancelar consultas em um painel unificado.
+* **Quem será beneficiado:** Recepção e veterinários.
+* **Por que deve fazer parte da v1:** Elimina conflitos de horário e a dependência exclusiva de controles manuais via telefone/WhatsApp, organizando o fluxo diário da clínica.
+
+#### 3. Agendamento de Consultas pelo Celular (Tutor)
+* **Qual necessidade atende:** Possibilita que os donos dos pets marquem consultas diretamente pelo smartphone de forma rápida.
+* **Quem será beneficiado:** Tutores e recepção (que terá redução na carga de mensagens e ligações).
+* **Por que deve fazer parte da v1:** Atende à principal expectativa dos clientes externos e moderniza o canal de entrada de atendimentos da clínica.
+
+#### 4. Consulta e Registro de Prontuário Eletrônico (Veterinário)
+* **Qual necessidade atende:** Permite consultar rapidamente históricos de consultas, vacinas e medicamentos, além de registrar novos diagnósticos e tratamentos.
+* **Quem será beneficiado:** Veterinários (agilidade e segurança clínica) e animais/tutores (atendimento mais preciso).
+* **Por que deve fazer parte da v1:** Resolve o maior gargalo operacional descrito no estudo de caso (fichas físicas e arquivos separados que atrasam o atendimento médico).
+
+#### 5. Envio de Lembretes Automáticos de Vacinação
+* **Qual necessidade atende:** Notifica os tutores automaticamente sobre datas próximas de vacinação dos seus animais.
+* **Quem será beneficiado:** Tutores (prevenção da saúde do pet) e proprietário/clínica (aumento da taxa de retorno e receita recorrente).
+* **Por que deve fazer parte da v1:** É uma demanda explícita dos tutores, possui baixa complexidade técnica de implementação (comparada a pagamentos online) e gera retorno financeiro direto para ajudar a clínica a custear as próximas evoluções do sistema.
+
+---
+
+#### Análise dos Riscos de Adiar as Demais Funcionalidades
+* **Adiamento dos Relatórios Gerenciais:** O gerente não terá gráficos automatizados na v1, o que pode exigir contagem manual temporária na tela da agenda; contudo, como os dados das consultas já estarão salvos no banco, o relatório poderá ser facilmente adicionado na v2.
+* **Adiamento do Pagamento pelo Aplicativo:** A clínica continuará recebendo presencialmente na recepção (cartão/Pix/dinheiro), mantendo o fluxo financeiro atual sem risco de falhas de integração bancária ou atrasos no cronograma de 4 meses.
+* **Adiamento do Chat com Veterinário e Área de Fotos:** O risco de adiar ambos é muito baixo para o negócio, pois não afetam a operação clínica. Pelo contrário, incluí-los agora traria alto risco de **estouro de orçamento e prazo**, além de gerar sobrecarga de mensagens informais para os veterinários.

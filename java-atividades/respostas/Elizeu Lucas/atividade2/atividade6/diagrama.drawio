@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='utf-8'?>
+<mxfile host="app.diagrams.net">
+  <diagram name="Atividade 6" id="atividade6">
+    <mxGraphModel dx="1400" dy="1200" grid="1" gridSize="10" page="1" pageWidth="1400" pageHeight="1400" background="#ffffff">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="FormaGeometrica" value="&amp;lt;&amp;lt;abstract&amp;gt;&amp;gt;&lt;br&gt;&lt;i&gt;FormaGeometrica&lt;/i&gt;" style="swimlane;html=1;startSize=44;horizontal=1;fillColor=#ffffff;swimlaneFillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontSize=15;fontStyle=1;align=center;collapsible=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="450" y="40" width="650" height="173" />
+        </mxCell>
+        <mxCell id="FormaGeometrica-atributos" value=" " style="text;html=1;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=top;spacing=8;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontSize=13;" vertex="1" parent="FormaGeometrica">
+          <mxGeometry as="geometry" y="44" width="650" height="40" />
+        </mxCell>
+        <mxCell id="FormaGeometrica-operacoes" value="+ FormaGeometrica()&lt;br&gt;&lt;i&gt;+ calcularArea(): double {abstract}&lt;/i&gt;&lt;br&gt;+ exibirResultado(): void" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=top;spacing=8;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontSize=13;" vertex="1" parent="FormaGeometrica">
+          <mxGeometry as="geometry" y="84" width="650" height="89" />
+        </mxCell>
+        <mxCell id="Circulo" value="Circulo" style="swimlane;html=1;startSize=44;horizontal=1;fillColor=#ffffff;swimlaneFillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontSize=15;fontStyle=1;align=center;collapsible=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="30" y="650" width="650" height="173" />
+        </mxCell>
+        <mxCell id="Circulo-atributos" value="- raio: double" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=top;spacing=8;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontSize=13;" vertex="1" parent="Circulo">
+          <mxGeometry as="geometry" y="44" width="650" height="40" />
+        </mxCell>
+        <mxCell id="Circulo-operacoes" value="+ Circulo(raio: double)&lt;br&gt;+ getRaio(): double&lt;br&gt;+ calcularArea(): double" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=top;spacing=8;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontSize=13;" vertex="1" parent="Circulo">
+          <mxGeometry as="geometry" y="84" width="650" height="89" />
+        </mxCell>
+        <mxCell id="Circulo-heranca" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=0;endSize=20;strokeColor=#000000;strokeWidth=1.5;exitX=0.5;exitY=0;entryX=0.25;entryY=1;" edge="1" parent="1" source="Circulo" target="FormaGeometrica">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+        <mxCell id="Retangulo" value="Retangulo" style="swimlane;html=1;startSize=44;horizontal=1;fillColor=#ffffff;swimlaneFillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontSize=15;fontStyle=1;align=center;collapsible=0;" vertex="1" parent="1">
+          <mxGeometry as="geometry" x="720" y="650" width="650" height="216" />
+        </mxCell>
+        <mxCell id="Retangulo-atributos" value="- base: double&lt;br&gt;- altura: double" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=top;spacing=8;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontSize=13;" vertex="1" parent="Retangulo">
+          <mxGeometry as="geometry" y="44" width="650" height="60" />
+        </mxCell>
+        <mxCell id="Retangulo-operacoes" value="+ Retangulo(base: double, altura: double)&lt;br&gt;+ getBase(): double&lt;br&gt;+ getAltura(): double&lt;br&gt;+ calcularArea(): double" style="text;html=1;whiteSpace=wrap;overflow=hidden;align=left;verticalAlign=top;spacing=8;fillColor=#ffffff;strokeColor=#000000;fontColor=#000000;fontSize=13;" vertex="1" parent="Retangulo">
+          <mxGeometry as="geometry" y="104" width="650" height="112" />
+        </mxCell>
+        <mxCell id="Retangulo-heranca" style="edgeStyle=orthogonalEdgeStyle;html=1;endArrow=block;endFill=0;endSize=20;strokeColor=#000000;strokeWidth=1.5;exitX=0.5;exitY=0;entryX=0.75;entryY=1;" edge="1" parent="1" source="Retangulo" target="FormaGeometrica">
+          <mxGeometry as="geometry" relative="1" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

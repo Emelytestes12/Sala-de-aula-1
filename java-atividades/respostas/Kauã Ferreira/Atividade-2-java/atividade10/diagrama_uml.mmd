@@ -1,0 +1,17 @@
+classDiagram
+class Transporte{
+-String modelo
+-int capacidadePassageiros
++mover() void
++exibirInformacoes() void
+}
+class Onibus{
+-double tarifa
++mover() void
+}
+class Bicicleta{
+-String tipo
++mover() void
+}
+Transporte <|-- Onibus
+Transporte <|-- Bicicleta

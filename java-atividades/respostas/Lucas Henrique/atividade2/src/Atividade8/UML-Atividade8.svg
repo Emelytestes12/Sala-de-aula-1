@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="947" height="486" viewBox="0 0 947 486" font-family="Consolas, monospace" font-size="12">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="10" y="20" font-size="13" fill="#555">UML - Atividade 8</text>
+<polyline points="242.5,288 242.5,243 473.5,243 473.5,214" fill="none" stroke="#333" stroke-width="1.2"/>
+<polyline points="726.0,288 726.0,243 473.5,243 473.5,214" fill="none" stroke="#333" stroke-width="1.2"/>
+<polygon points="473.5,198 464.5,214 482.5,214" fill="#fff" stroke="#333" stroke-width="1.2"/>
+<rect x="350.0" y="40" width="247" height="158" fill="#fff" stroke="#6c8ebf"/>
+<rect x="350.0" y="40" width="247" height="26" fill="#dae8fc" stroke="#6c8ebf"/>
+<text x="473.5" y="57" text-anchor="middle" font-weight="bold">Pagamento</text>
+<text x="358.0" y="83">- valor: double</text>
+<line x1="350.0" y1="96.0" x2="597.0" y2="96.0" stroke="#6c8ebf"/>
+<text x="358.0" y="115.0">+ Pagamento(valor: double)</text>
+<text x="358.0" y="133.0">+ getValor(): double</text>
+<text x="358.0" y="151.0">+ setValor(valor: double): void</text>
+<text x="358.0" y="169.0">+ processarPagamento(): void</text>
+<text x="358.0" y="187.0">+ exibirComprovante(): void</text>
+<rect x="40.0" y="288" width="405" height="158" fill="#fff" stroke="#6c8ebf"/>
+<rect x="40.0" y="288" width="405" height="26" fill="#dae8fc" stroke="#6c8ebf"/>
+<text x="242.5" y="305" text-anchor="middle" font-weight="bold">PagamentoCartao</text>
+<text x="48.0" y="331">- numeroParcelas: int</text>
+<line x1="40.0" y1="344.0" x2="445.0" y2="344.0" stroke="#6c8ebf"/>
+<text x="48.0" y="363.0">+ PagamentoCartao(valor: double, numeroParcelas: int)</text>
+<text x="48.0" y="381.0">+ getNumeroParcelas(): int</text>
+<text x="48.0" y="399.0">+ setNumeroParcelas(numeroParcelas: int): void</text>
+<text x="48.0" y="417.0">+ processarPagamento(): void</text>
+<text x="48.0" y="435.0">+ exibirComprovante(): void</text>
+<rect x="545.0" y="288" width="362" height="158" fill="#fff" stroke="#6c8ebf"/>
+<rect x="545.0" y="288" width="362" height="26" fill="#dae8fc" stroke="#6c8ebf"/>
+<text x="726.0" y="305" text-anchor="middle" font-weight="bold">PagamentoPix</text>
+<text x="553.0" y="331">- chavePix: String</text>
+<line x1="545.0" y1="344.0" x2="907.0" y2="344.0" stroke="#6c8ebf"/>
+<text x="553.0" y="363.0">+ PagamentoPix(valor: double, chavePix: String)</text>
+<text x="553.0" y="381.0">+ getChavePix(): String</text>
+<text x="553.0" y="399.0">+ setChavePix(chavePix: String): void</text>
+<text x="553.0" y="417.0">+ processarPagamento(): void</text>
+<text x="553.0" y="435.0">+ exibirComprovante(): void</text>
+</svg>

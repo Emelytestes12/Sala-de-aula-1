@@ -1,0 +1,34 @@
+@startuml diagrama_uml
+skinparam classAttributeIconSize 0
+class ContaBancaria {
+  - titular: String
+  - saldo: double
+  + ContaBancaria(titular: String, saldo: double)
+  + depositar(valor: double): void
+  + sacar(valor: double): void
+  + exibirSaldo(): void
+  + getTitular(): String
+  + setTitular(titular: String): void
+  + getSaldo(): double
+  # setSaldo(saldo: double): void
+}
+
+class ContaCorrente {
+  - taxaSaque: double
+  + ContaCorrente(titular: String, saldo: double, taxaSaque: double)
+  + sacar(valor: double): void
+  + getTaxaSaque(): double
+  + setTaxaSaque(taxaSaque: double): void
+}
+
+class ContaPoupanca {
+  - taxaRendimento: double
+  + ContaPoupanca(titular: String, saldo: double, taxaRendimento: double)
+  + sacar(valor: double): void
+  + getTaxaRendimento(): double
+  + setTaxaRendimento(taxaRendimento: double): void
+}
+
+ContaBancaria <|-- ContaCorrente
+ContaBancaria <|-- ContaPoupanca
+@enduml

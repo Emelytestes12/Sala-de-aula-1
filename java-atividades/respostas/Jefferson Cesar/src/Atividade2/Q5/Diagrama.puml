@@ -1,0 +1,24 @@
+@startuml
+class ContaBancaria {
+  - titular : String
+  - saldo : double
+  + ContaBancaria(titular : String, saldoInicial : double)
+  + depositar(valor : double) : void
+  + sacar(valor : double) : void
+  + exibirSaldo() : void
+  # getSaldo() : double
+  # setSaldo(saldo : double) : void
+}
+class ContaCorrente {
+  - taxaSaque : double
+  + ContaCorrente(titular : String, saldoInicial : double, taxaSaque : double)
+  + sacar(valor : double) : void
+}
+class ContaPoupanca {
+  - taxaRendimento : double
+  + ContaPoupanca(titular : String, saldoInicial : double, taxaRendimento : double)
+  + sacar(valor : double) : void
+}
+ContaBancaria <|-- ContaCorrente
+ContaBancaria <|-- ContaPoupanca
+@enduml

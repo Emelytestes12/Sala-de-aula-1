@@ -1,0 +1,20 @@
+package atividade01_funcionarios;
+
+public class Main {
+    public static void main(String[] args) {
+        Gerente gerente = new Gerente("Carlos Almeida", 8000.00, 2500.00);
+        Vendedor vendedor = new Vendedor("Fernanda Costa", 2500.00, 1200.00);
+
+        gerente.exibirDados();
+        System.out.println("----------------------------");
+        vendedor.exibirDados();
+
+        System.out.println("----------------------------");
+        System.out.printf("Salário calculado do gerente: R$ %.2f%n", gerente.calcularSalario());
+        System.out.printf("Salário calculado do vendedor: R$ %.2f%n", vendedor.calcularSalario());
+
+        // usando set: novo bônus para o gerente
+        gerente.setBonus(3000.00);
+        System.out.printf("Novo salário do gerente (bônus %.2f): R$ %.2f%n", gerente.getBonus(), gerente.calcularSalario());
+    }
+}

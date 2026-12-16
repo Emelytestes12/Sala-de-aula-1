@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1256" height="638" viewBox="0 0 1256 638">
+<rect width="100%" height="100%" fill="#ffffff"/>
+<text x="628.4" y="32" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="bold" fill="#111827">Atividade 9 — Sistema de Dispositivos Eletrônicos</text>
+<rect x="428.7" y="60.0" width="399.3" height="262.0" fill="#ffffff" stroke="#1f2937" stroke-width="1.5"/>
+<rect x="428.7" y="60.0" width="399.3" height="38.0" fill="#dbeafe" stroke="#1f2937" stroke-width="1.5"/>
+<text x="628.4" y="85.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#111827">Dispositivo</text>
+<line x1="428.7" y1="150.0" x2="828.0" y2="150.0" stroke="#1f2937" stroke-width="1.5"/>
+<text x="440.7" y="117.0" font-family="Consolas, Menlo, monospace" font-size="13" fill="#111827" xml:space="preserve">- marca : String</text>
+<text x="440.7" y="137.0" font-family="Consolas, Menlo, monospace" font-size="13" fill="#111827" xml:space="preserve">- ligado : boolean</text>
+<text x="440.7" y="169.0" font-family="Consolas, Menlo, monospace" font-size="13" fill="#111827" xml:space="preserve">+ Dispositivo(marca : String, ligado : boolean)</text>
+<text x="440.7" y="189.0" font-family="Consolas, Menlo, monospace" font-size="13" fill="#111827" xml:space="preserve">+ getMarca() : String</text>
+<text x="440.7" y="209.0" font-family="Consolas, Menlo, monospace" font-size="13" fill="#111827" xml:space="preserve">+ setMarca(marca : String) : void</text>
+<text x="440.7" y="229.0" font-family="Consolas, Menlo, monospace" font-size="13" fill="#111827" xml:space="preserve">+ isLigado() : boolean</text>
+<text x="440.7" y="249.0" font-family="Consolas, Menlo, monospace" font-size="13" fill="#111827" xml:space="preserve"># setLigado(ligado : boolean) : void</text>
+<text x="440.7" y="269.0" font-family="Consolas, Menlo, monospace" font-size="13" fill="#111827" xml:space="preserve">+ ligar() : void</text>
+<text x="440.7" y="289.0" font-family="Consolas, Menlo, monospace" font-size="13" fill="#111827" xml:space="preserve">+ desligar() : void</text>
+<text x="440.7" y="309.0" font-family="Consolas, Menlo, monospace" font-size="13" fill="#111827" xml:space="preserve">+ exibirEstado() : void</text>
+<rect x="40.0" y="416.0" width="486.2" height="182.0" fill="#ffffff" stroke="#1f2937" stroke-width="1.5"/>
+<rect x="40.0" y="416.0" width="486.2" height="38.0" fill="#dbeafe" stroke="#1f2937" stroke-width="1.5"/>
+<text x="283.1" y="441.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#111827">Televisao</text>
+<line x1="40.0" y1="486.0" x2="526.2" y2="486.0" stroke="#1f2937" stroke-width="1.5"/>
+<text x="52.0" y="473.0" font-family="Consolas, Menlo, monospace" font-size="13" fill="#111827" xml:space="preserve">- canal : int</text>
+<text x="52.0" y="505.0" font-family="Consolas, Menlo, monospace" font-size="13" fill="#111827" xml:space="preserve">+ Televisao(marca : String, ligado : boolean, canal : int)</text>
+<text x="52.0" y="525.0" font-family="Consolas, Menlo, monospace" font-size="13" fill="#111827" xml:space="preserve">+ getCanal() : int</text>
+<text x="52.0" y="545.0" font-family="Consolas, Menlo, monospace" font-size="13" fill="#111827" xml:space="preserve">+ setCanal(canal : int) : void</text>
+<text x="52.0" y="565.0" font-family="Consolas, Menlo, monospace" font-size="13" fill="#111827" xml:space="preserve">+ ligar() : void</text>
+<text x="52.0" y="585.0" font-family="Consolas, Menlo, monospace" font-size="13" fill="#111827" xml:space="preserve">+ exibirEstado() : void</text>
+<rect x="596.2" y="416.0" width="620.5" height="182.0" fill="#ffffff" stroke="#1f2937" stroke-width="1.5"/>
+<rect x="596.2" y="416.0" width="620.5" height="38.0" fill="#dbeafe" stroke="#1f2937" stroke-width="1.5"/>
+<text x="906.5" y="441.0" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" font-weight="bold" fill="#111827">Computador</text>
+<line x1="596.2" y1="486.0" x2="1216.7" y2="486.0" stroke="#1f2937" stroke-width="1.5"/>
+<text x="608.2" y="473.0" font-family="Consolas, Menlo, monospace" font-size="13" fill="#111827" xml:space="preserve">- sistemaOperacional : String</text>
+<text x="608.2" y="505.0" font-family="Consolas, Menlo, monospace" font-size="13" fill="#111827" xml:space="preserve">+ Computador(marca : String, ligado : boolean, sistemaOperacional : String)</text>
+<text x="608.2" y="525.0" font-family="Consolas, Menlo, monospace" font-size="13" fill="#111827" xml:space="preserve">+ getSistemaOperacional() : String</text>
+<text x="608.2" y="545.0" font-family="Consolas, Menlo, monospace" font-size="13" fill="#111827" xml:space="preserve">+ setSistemaOperacional(sistemaOperacional : String) : void</text>
+<text x="608.2" y="565.0" font-family="Consolas, Menlo, monospace" font-size="13" fill="#111827" xml:space="preserve">+ ligar() : void</text>
+<text x="608.2" y="585.0" font-family="Consolas, Menlo, monospace" font-size="13" fill="#111827" xml:space="preserve">+ exibirEstado() : void</text>
+<polygon points="628.4,322.0 618.4,340.0 638.4,340.0" fill="#ffffff" stroke="#1f2937" stroke-width="1.5"/>
+<line x1="628.4" y1="340.0" x2="628.4" y2="378.0" stroke="#1f2937" stroke-width="1.5"/>
+<line x1="283.1" y1="378.0" x2="906.5" y2="378.0" stroke="#1f2937" stroke-width="1.5"/>
+<line x1="283.1" y1="378.0" x2="283.1" y2="416.0" stroke="#1f2937" stroke-width="1.5"/>
+<line x1="906.5" y1="378.0" x2="906.5" y2="416.0" stroke="#1f2937" stroke-width="1.5"/>
+</svg>

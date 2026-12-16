@@ -1,0 +1,33 @@
+@startuml sequencia
+actor "Usuário" as U
+participant "SistemaBiblioteca" as SB
+participant "Exemplar" as Ex
+participant "Usuario" as UC
+participant "Emprestimo" as Emp
+
+U -> SB : 1. solicitarEmprestimo(matricula, codigoExemplar)
+activate SB
+
+SB -> Ex : 2. verificarDisponibilidade()
+activate Ex
+Ex --> SB : statusDisponibilidade
+deactivate Ex
+
+alt exemplar disponível == verdadeiro
+    SB -> UC : 3. verificarAutorizacao(matricula)
+    activate UC
+    UC --> SB : autorizado = true   
+    deactivate UC
+
+    SB -> Emp : 4. registrarEmprestimo(usuario, exemplar)
+    activate Emp
+    Emp --> SB : confirmacaoRegistro
+    deactivate Emp
+
+    SB --> U : 5. exibirConfirmacao("Empréstimo realizado com sucesso")
+else exemplar disponível == falso
+    SB --> U : notificarIndisponibilidade("Exemplar indisponível no momento")
+end
+
+deactivate SB
+@enduml

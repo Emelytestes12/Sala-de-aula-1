@@ -1,0 +1,17 @@
+classDiagram
+class MaterialBiblioteca{
+-String titulo
+-int anoPublicacao
++calcularPrazoEmprestimo() int
++exibirInformacoes() void
+}
+class Livro{
+-String autor
++calcularPrazoEmprestimo() int
+}
+class Revista{
+-int edicao
++calcularPrazoEmprestimo() int
+}
+MaterialBiblioteca <|-- Livro
+MaterialBiblioteca <|-- Revista

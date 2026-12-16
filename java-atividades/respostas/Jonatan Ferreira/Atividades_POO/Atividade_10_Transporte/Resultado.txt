@@ -1,0 +1,20 @@
+modelo: Urbano
+capacidadePassageiros: 40
+tarifa: 4.5
+Ônibus transportando passageiros
+
+modelo: Rodoviário
+capacidadePassageiros: 50
+tarifa: 25.0
+Ônibus transportando passageiros
+
+modelo: Caloi
+capacidadePassageiros: 1
+tipo: Mountain bike
+Bicicleta em movimento
+
+modelo: Oggi
+capacidadePassageiros: 1
+tipo: Speed
+Bicicleta em movimento
+
